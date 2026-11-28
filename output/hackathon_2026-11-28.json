@@ -1,0 +1,418 @@
+[
+  {
+    "name": "marlonka/fingertip",
+    "url": "https://github.com/marlonka/fingertip",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "marlonka/fingertip Explore diagrams, images, and maps through touch and voice — real-time haptic vector graphics & audio guidance f",
+      "marlonka/fingertip Explore diagrams, images, and maps through touch and voice — real-time haptic vect"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Explore diagrams, images, and maps through touch and voice — real-time haptic vector graphics & audio guidance for blind and visually impaired people.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-28T16:05:41.342341",
+    "hash_id": "a74a6bbbf559"
+  },
+  {
+    "name": "arasheslamii/subkiller",
+    "url": "https://github.com/arasheslamii/subkiller",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "arasheslamii/subkiller killswitch: AI agents that find your forgotten subscriptions and cancel them",
+      "arasheslamii/subkiller killswitch: AI agents that find your forgotten subscriptions and cancel them for you, beating dark patte"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "killswitch: AI agents that find your forgotten subscriptions and cancel them for you, beating dark patterns. Built on H Company Agents API + ElevenLabs.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-28T16:05:41.342397",
+    "hash_id": "32ef20d7ba5a"
+  },
+  {
+    "name": "Shivakumarsullagaddi/civic-pothole-triage-v1",
+    "url": "https://github.com/Shivakumarsullagaddi/civic-pothole-triage-v1",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "checks, face and number-plate blur, sealed evidence anyone can verify, and our own YOLO11 model on CPU. Built with Gemini on Google Cloud.",
+      "Shivakumarsullagaddi/civic-pothole-triage-v1 Potholes get reported. Ours get fixed, and proved. Measure → Re"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Potholes get reported. Ours get fixed, and proved. Measure → Report → Verify for Bengaluru's 369 GBA wards: fake-photo checks, face and number-plate blur, sealed evidence anyone can verify, and our own YOLO11 model on CPU. Built with Gemini on Google Cloud.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-28T16:05:41.342427",
+    "hash_id": "91e94408d896"
+  },
+  {
+    "name": "CodeByHamad/awaz-e-sehat",
+    "url": "https://github.com/CodeByHamad/awaz-e-sehat",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "CodeByHamad/awaz-e-sehat Bilingual healthcare prototype for guided symptom intake, care navigation, and personal health records."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Bilingual healthcare prototype for guided symptom intake, care navigation, and personal health records.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-28T16:05:41.342451",
+    "hash_id": "15d62284925d"
+  },
+  {
+    "name": "ShahaDeven/Agent_Verdict",
+    "url": "https://github.com/ShahaDeven/Agent_Verdict",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ShahaDeven/Agent_Verdict AI agents say \"done\" when they aren't. Agent Verdict checks every web-agent run with Muse Ember: did it really succeed, and where's"
+    ],
+    "prizes_cash": [
+      "'s the proof? Sends the unsure ones to a person. Most precise of six judges on AgentRewardBench, at $0.61 per 1,000 runs."
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "AI agents say \"done\" when they aren't. Agent Verdict checks every web-agent run with Muse Ember: did it really succeed, and where's the proof? Sends the unsure ones to a person. Most precise of six judges on AgentRewardBench, at $0.61 per 1,000 runs.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-28T16:05:41.342475",
+    "hash_id": "bd2c992a08af"
+  },
+  {
+    "name": "Auenchanters/Google-Gemini-4-sprint",
+    "url": "https://github.com/Auenchanters/Google-Gemini-4-sprint",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "uspects who each know only their slice of a hidden crime timeline; pin their lies on the evidence board and earn a confession. FastAPI on Cloud Run, Vertex AI, Firestore."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Ground Truth: a noir interrogation game. Three Gemini 4 Neon agents play suspects who each know only their slice of a hidden crime timeline; pin their lies on the evidence board and earn a confession. FastAPI on Cloud Run, Vertex AI, Firestore.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-28T16:05:41.342495",
+    "hash_id": "88ca486a472b"
+  },
+  {
+    "name": "Agerox/asistente-inventario-inox",
+    "url": "https://github.com/Agerox/asistente-inventario-inox",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Agerox/asistente-inventario-inox 🏆 Ganador del reto de Acerinox en IndesIAhack 2026. Asistente que entiende peticiones colo"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "🏆 Ganador del reto de Acerinox en IndesIAhack 2026. Asistente que entiende peticiones coloquiales de acero inoxidable y responde con bultos reales del inventario, sin inventar.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-28T16:05:41.342521",
+    "hash_id": "002adedc5a8f"
+  },
+  {
+    "name": "saanvikrishna/flagsmith-early-access",
+    "url": "https://github.com/saanvikrishna/flagsmith-early-access",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "saanvikrishna/flagsmith-early-access Flagsmith Early Access Agent Skill — per-customer feature access with verification, nega"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Flagsmith Early Access Agent Skill — per-customer feature access with verification, negative control, expiry trail, and override cleanup (Toggle Wars Track 04)",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-28T16:05:41.342542",
+    "hash_id": "2aa236d178e4"
+  },
+  {
+    "name": "harshbhx/probate",
+    "url": "https://github.com/harshbhx/probate",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "harshbhx/probate My agent dies every night. A court decides what its child inherits. A family of emai"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "My agent dies every night. A court decides what its child inherits. A family of email agents on Fly.io Sprites, with a two-layer court that turns the tricks that fooled a parent into instincts for its children.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-28T16:05:41.342560",
+    "hash_id": "c837e1c64439"
+  },
+  {
+    "name": "vkarach/rule-drift",
+    "url": "https://github.com/vkarach/rule-drift",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "vkarach/rule-drift Reproducible check for business rules duplicated and drifting apart in AI-generated"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Reproducible check for business rules duplicated and drifting apart in AI-generated patches",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-28T16:05:41.342573",
+    "hash_id": "301f0e475dca"
+  },
+  {
+    "name": "VektorGeist/sensoryne",
+    "url": "https://github.com/VektorGeist/sensoryne",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "judges it against the work as written, and names what is wrong. A second connection point lets a separate judge model read the full record and judge the work itself."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Independent Perceptual Evaluation and Improvement Platform: Sensoryne perceives a model's finished work, judges it against the work as written, and names what is wrong. A second connection point lets a separate judge model read the full record and judge the work itself.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-28T16:05:41.342594",
+    "hash_id": "1f7c49354074"
+  },
+  {
+    "name": "AbdulAlharbi/exec-advisor",
+    "url": "https://github.com/AbdulAlharbi/exec-advisor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AbdulAlharbi/exec-advisor Multi-agent AI executive advisor: grounded findings, adversarial review, computed"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent AI executive advisor: grounded findings, adversarial review, computed change detection.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-28T16:05:41.342607",
+    "hash_id": "1e752a4aad97"
+  },
+  {
+    "name": "ahettt/potluck",
+    "url": "https://github.com/ahettt/potluck",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ahettt/potluck An AI agent that runs a shared money pool end to end on PayPal: it invoices every contributor, chases the stragglers, and at t"
+    ],
+    "prizes_cash": [
+      "ahettt/potluck An AI agent that runs a shared money pool end to end on PayPal: it invoices every contributor, chases the stragglers, and at the de"
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "An AI agent that runs a shared money pool end to end on PayPal: it invoices every contributor, chases the stragglers, and at the deadline either releases the pool or refunds everyone to the cent. Code constrains the money; the judgement is the agent's.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-28T16:05:41.342626",
+    "hash_id": "def365158a7f"
+  },
+  {
+    "name": "mdharishsuhaib/Jetvo",
+    "url": "https://github.com/mdharishsuhaib/Jetvo",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "mdharishsuhaib/Jetvo Prove your Flagsmith kill switch is actually off: runtime kill-switch verification",
+      "mdharishsuhaib/Jetvo Prove your Flagsmith kill switch is actually off: runtime kill-switch verification for self-hosted Flagsmith. Toggle Wars Trac"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Prove your Flagsmith kill switch is actually off: runtime kill-switch verification for self-hosted Flagsmith. Toggle Wars Track 03.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-28T16:05:41.342641",
+    "hash_id": "a0db7dd4d76f"
+  },
+  {
+    "name": "arrnaya/AgentRIA",
+    "url": "https://github.com/arrnaya/AgentRIA",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "arrnaya/AgentRIA RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence o"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence on The Graph, Hedera x402, and ENSv2. Built for ETHGlobal Online 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-28T16:05:41.342676",
+    "hash_id": "3824d97cbd96"
+  },
+  {
+    "name": "acgs-ai/clinicalguard",
+    "url": "https://github.com/acgs-ai/clinicalguard",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "acgs-ai/clinicalguard Constitutional AI governance for clinical decision support"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Constitutional AI governance for clinical decision support",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-28T16:05:41.342689",
+    "hash_id": "81f2340ca49a"
+  },
+  {
+    "name": "YukiOgw/trick-or-trust",
+    "url": "https://github.com/YukiOgw/trick-or-trust",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "al screen. ghostkit: a hook policy engine (Python stdlib only). Haunted House: practice rooms with harmless traps. Night Watch: a guard and audit for everyday projects. Kiroween 2026, Skeleton Crew."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Practice approving AI agent commands on the real Kiro approval screen. ghostkit: a hook policy engine (Python stdlib only). Haunted House: practice rooms with harmless traps. Night Watch: a guard and audit for everyday projects. Kiroween 2026, Skeleton Crew.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-28T16:05:41.342718",
+    "hash_id": "43f498032874"
+  }
+]
