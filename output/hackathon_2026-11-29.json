@@ -1,0 +1,315 @@
+[
+  {
+    "name": "Am121000/fleet-guardian-simulator",
+    "url": "https://github.com/Am121000/fleet-guardian-simulator",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Am121000/fleet-guardian-simulator Fleet Guardian AI simulator and enricher: Bengaluru cab telemetry, trips and city e"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Fleet Guardian AI simulator and enricher: Bengaluru cab telemetry, trips and city events, plus a Condense stage that adapts Data Simulator packets to cabs",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-29T16:09:02.635263",
+    "hash_id": "f9c825dfa909"
+  },
+  {
+    "name": "Am121000/fleet-guardian-backend",
+    "url": "https://github.com/Am121000/fleet-guardian-backend",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Am121000/fleet-guardian-backend Fleet Guardian AI backend: reads Condense Kafka telemetry, scores cab risk, forecasts"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Fleet Guardian AI backend: reads Condense Kafka telemetry, scores cab risk, forecasts faults, tracks trips and profit, serves a live API (FastAPI)",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-29T16:09:02.635306",
+    "hash_id": "3af62c2652d6"
+  },
+  {
+    "name": "harshbhx/probate",
+    "url": "https://github.com/harshbhx/probate",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "harshbhx/probate My agent dies every night. A court decides what its child inherits. A family of emai"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "My agent dies every night. A court decides what its child inherits. A family of email agents on Fly.io Sprites, with a two-layer court that turns what it convicts into instincts the next generations are born with.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-29T16:09:02.635361",
+    "hash_id": "495b74182b1e"
+  },
+  {
+    "name": "Ammarieyaaa/eterna",
+    "url": "https://github.com/Ammarieyaaa/eterna",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Ammarieyaaa/eterna Eterna 🎞️ Archives audiovisuelles retrouvées, restaurées et transmises, de manière é"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Eterna 🎞️ Archives audiovisuelles retrouvées, restaurées et transmises, de manière éthique. L'IA prépare, l'humain décide, les personnes filmées consentent. Hackathon IA Éthique 360 (OIF, JEI INSAT), équipe TV5.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-29T16:09:02.635406",
+    "hash_id": "9eb83669fd34"
+  },
+  {
+    "name": "shepsci/kaggle-skill",
+    "url": "https://github.com/shepsci/kaggle-skill",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "aggle integration plugin/skill for AI coding agents — competition reports, dataset/model downloads, notebook execution, and badge collection. Works with Claude Code, Gemini CLI, Cursor, Codex, OpenCla"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Complete Kaggle integration plugin/skill for AI coding agents — competition reports, dataset/model downloads, notebook execution, and badge collection. Works with Claude Code, Gemini CLI, Cursor, Codex, OpenClaw, and 35+ agents via skills.sh.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-29T16:09:02.635436",
+    "hash_id": "2859ec5ef48e"
+  },
+  {
+    "name": "simonkruelle/Wuji-Quartet",
+    "url": "https://github.com/simonkruelle/Wuji-Quartet",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ruelle/Wuji-Quartet 🏆 Category winner (Elderly and Rehabilitation) and 3rd place overall, Leukerbad Robotics Carnival '26. Two Wuji Hand 2 robot hands play the piano and teach it to your fingers: a MI",
+      "simonkruelle/Wuji-Quartet 🏆 Category winner (Elderly and Rehabilitation) and 3rd place overall, Leukerbad Robotics Carni"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "🏆 Category winner (Elderly and Rehabilitation) and 3rd place overall, Leukerbad Robotics Carnival '26. Two Wuji Hand 2 robot hands play the piano and teach it to your fingers: a MIDI file in, a finger plan out, found by sampling-based trajectory optimisation in MuJoCo.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-29T16:09:02.635466",
+    "hash_id": "a8c136f2f7f7"
+  },
+  {
+    "name": "vivekyarra/prompt-vs-skill",
+    "url": "https://github.com/vivekyarra/prompt-vs-skill",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "vivekyarra/prompt-vs-skill Handoff: prompt or Agent Skill? A pre-registered Flagsmith experiment (440 real"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Handoff: prompt or Agent Skill? A pre-registered Flagsmith experiment (440 real agent runs) that measures which handoff gets a coding agent to a working A/B test.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-29T16:09:02.635497",
+    "hash_id": "854020e60d9a"
+  },
+  {
+    "name": "1919-14/ASHA-Voice",
+    "url": "https://github.com/1919-14/ASHA-Voice",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "1919-14/ASHA-Voice Voice-first health records for India's ASHA workers. Speak a home visit, hear back only the uncertain fields, correct by voice. Confidence-gated read-back; Hindi, English and"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Voice-first health records for India's ASHA workers. Speak a home visit, hear back only the uncertain fields, correct by voice. Confidence-gated read-back; Hindi, English and Hinglish. Built for Scaler x Wispr Flow \"India Runs on Voice\".",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-29T16:09:02.635532",
+    "hash_id": "8d8b7350aa43"
+  },
+  {
+    "name": "AbdulAlharbi/exec-advisor",
+    "url": "https://github.com/AbdulAlharbi/exec-advisor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AbdulAlharbi/exec-advisor Multi-agent AI executive advisor: grounded findings, adversarial review, computed"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent AI executive advisor: grounded findings, adversarial review, computed change detection.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-29T16:09:02.635573",
+    "hash_id": "3e5cf545a643"
+  },
+  {
+    "name": "MysteryMindz/fin02-twinventure",
+    "url": "https://github.com/MysteryMindz/fin02-twinventure",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "MysteryMindz/fin02-twinventure VentureTwin: evidence-driven startup validation, financial simulation, attack and rescue analysis, and reproducible decision proof."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "VentureTwin: evidence-driven startup validation, financial simulation, attack and rescue analysis, and reproducible decision proof.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-29T16:09:02.635591",
+    "hash_id": "c9c9854d27e5"
+  },
+  {
+    "name": "astmirzhan/smart-mining",
+    "url": "https://github.com/astmirzhan/smart-mining",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "astmirzhan/smart-mining Smart Mining (AI Hackathon 2026, Semey): haul truck stop causes and cycle time with Light"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Smart Mining (AI Hackathon 2026, Semey): haul truck stop causes and cycle time with LightGBM and linear median regression, RU/KZ dispatcher demo",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-29T16:09:02.635607",
+    "hash_id": "4e6bd47cab11"
+  },
+  {
+    "name": "Miguellf02/agents-with-taste",
+    "url": "https://github.com/Miguellf02/agents-with-taste",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Miguellf02/agents-with-taste Due-diligence agent: give it a software vendor's URL, get a Green / Yellow / Red verdict on the product and the company with a verified"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Due-diligence agent: give it a software vendor's URL, get a Green / Yellow / Red verdict on the product and the company with a verified source link behind every reason. Built at the AI Agents Berlin hackathon (Stackgini challenge).",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-29T16:09:02.635627",
+    "hash_id": "c2b25fd6c1b4"
+  },
+  {
+    "name": "HillaryIkhais/Waive",
+    "url": "https://github.com/HillaryIkhais/Waive",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "HillaryIkhais/Waive One penalty. One appeal. Make it count. Autonomous Companies House penalty-appeal Br"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "One penalty. One appeal. Make it count. Autonomous Companies House penalty-appeal Browser Agent.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-11-29T16:09:02.635642",
+    "hash_id": "bdaaab4cf638"
+  }
+]
