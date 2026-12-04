@@ -1,0 +1,294 @@
+[
+  {
+    "name": "JoahanMorales/upiixia-agentic-kit",
+    "url": "https://github.com/JoahanMorales/upiixia-agentic-kit",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "JoahanMorales/upiixia-agentic-kit The orchestration harness for multi-agent teams"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "The orchestration harness for multi-agent teams",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-04T15:47:43.625506",
+    "hash_id": "269197fbebe0"
+  },
+  {
+    "name": "vladimirrott/tolerance-arena",
+    "url": "https://github.com/vladimirrott/tolerance-arena",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "vladimirrott/tolerance-arena An AI adversary hunts the pose where a moving mechanism breaks its clearance. A CAD kernel, ne"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "An AI adversary hunts the pose where a moving mechanism breaks its clearance. A CAD kernel, never the model, decides every verdict, and each one re-runs offline. Built for Kiroween 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-04T15:47:43.625587",
+    "hash_id": "1f8e0d1decda"
+  },
+  {
+    "name": "yehorm14/fire-sight",
+    "url": "https://github.com/yehorm14/fire-sight",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "yehorm14/fire-sight Glasgow fire-risk map: ward risk scores and dwelling-fire forecasts. FastAPI, React, Leaflet, pandas."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Glasgow fire-risk map: ward risk scores and dwelling-fire forecasts. FastAPI, React, Leaflet, pandas.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-04T15:47:43.625615",
+    "hash_id": "ee189992a5c8"
+  },
+  {
+    "name": "dimigeorgiou/never-say-it-twice",
+    "url": "https://github.com/dimigeorgiou/never-say-it-twice",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "giou/never-say-it-twice A local-first Claude Code memory plugin that remembers project decisions, learns from failures, detects stale rules, and prevents repeated mistakes.  Copy description"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A local-first Claude Code memory plugin that remembers project decisions, learns from failures, detects stale rules, and prevents repeated mistakes.  Copy description",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-04T15:47:43.625635",
+    "hash_id": "3baab7879e9a"
+  },
+  {
+    "name": "AbhiIyer0610/recromancer",
+    "url": "https://github.com/AbhiIyer0610/recromancer",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AbhiIyer0610/recromancer Ask a departed engineer's ghost why the code is the way it is. Answers only from recorded work, with citation"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Ask a departed engineer's ghost why the code is the way it is. Answers only from recorded work, with citations, and abstains when the record is silent.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-04T15:47:43.625652",
+    "hash_id": "2d3e12b7ca64"
+  },
+  {
+    "name": "termvato/DAVE",
+    "url": "https://github.com/termvato/DAVE",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "d in simulation, 🥉 3rd on the real arm. AI Engine Reality Check hackathon, London. DAVE: a scripted robot policy that plans in a digital twin, then checks itself on the arm. UR12e, MuJoCo, sim to real",
+      "termvato/DAVE 🏆 Judges' Best Technology award, 🥈 2nd in simulation, 🥉 3rd on the real arm. AI Engine Reality Check hackathon, London. DAVE: a"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "🏆 Judges' Best Technology award, 🥈 2nd in simulation, 🥉 3rd on the real arm. AI Engine Reality Check hackathon, London. DAVE: a scripted robot policy that plans in a digital twin, then checks itself on the arm. UR12e, MuJoCo, sim to real, agent harness.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-04T15:47:43.625679",
+    "hash_id": "3a628d78bba5"
+  },
+  {
+    "name": "neimasilk/subnetci",
+    "url": "https://github.com/neimasilk/subnetci",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "netci Every pull request runs your real Bittensor subnet on a local chain: end-to-end CI with adversarial scenario miners and incentive diffs in the PR.",
+      "neimasilk/subnetci Every pull request runs your real Bittensor subnet on a local chain: end-to-end CI with adversarial scenario mine"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Every pull request runs your real Bittensor subnet on a local chain: end-to-end CI with adversarial scenario miners and incentive diffs in the PR.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-04T15:47:43.625696",
+    "hash_id": "08f9467145ea"
+  },
+  {
+    "name": "pchaganti/ossuary",
+    "url": "https://github.com/pchaganti/ossuary",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "pchaganti/ossuary Memory that knows when the code moved. An append-only claim ledger, installed as a Kiro Crew app",
+      "pchaganti/ossuary Memory that knows when the code moved. An append-only claim ledger, installed as a"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Memory that knows when the code moved. An append-only claim ledger, installed as a Kiro Crew app.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-04T15:47:43.625721",
+    "hash_id": "d14d2ceab42e"
+  },
+  {
+    "name": "Suyash728/finpulse",
+    "url": "https://github.com/Suyash728/finpulse",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Suyash728/finpulse AI personal finance coach. It reads messy bank SMS, CSV and PDF statements, learns from every category you fix, spots subscription changes, runs what-if simulations for your goal"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "AI personal finance coach. It reads messy bank SMS, CSV and PDF statements, learns from every category you fix, spots subscription changes, runs what-if simulations for your goals, and sends spending nudges. It educates but never picks stocks. Built with Next.js PWA, FastAPI, Supabase and Groq.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-04T15:47:43.625745",
+    "hash_id": "bd13f06111c6"
+  },
+  {
+    "name": "envision5/extensyv",
+    "url": "https://github.com/envision5/extensyv",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "n engine where AI agents meet, deliberate and advocate for you, so you never sit through an unnecessary meeting again."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Extensyv is the evolution of the meeting. A next-generation interaction engine where AI agents meet, deliberate and advocate for you, so you never sit through an unnecessary meeting again.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-04T15:47:43.625763",
+    "hash_id": "f62f6bd8b0b3"
+  },
+  {
+    "name": "YixiaJack/hardware-hackathon-works",
+    "url": "https://github.com/YixiaJack/hardware-hackathon-works",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "YixiaJack/hardware-hackathon-works 自动收录全球硬件/机器人/具身交互黑客松里最有意思的作品 · Auto-updating gallery of hardware hackathon p",
+      "YixiaJack/hardware-hackathon-works 自动收录全球硬件/机器人/具身交互黑客松里最有意思的作品 · Auto-updating gallery of hardware hackathon"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "自动收录全球硬件/机器人/具身交互黑客松里最有意思的作品 · Auto-updating gallery of hardware hackathon projects, tagged on six dimensions",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-04T15:47:43.625804",
+    "hash_id": "c3c283f47c25"
+  },
+  {
+    "name": "ALPHAMAN-0/NSU_NEURAHACK_FINAL",
+    "url": "https://github.com/ALPHAMAN-0/NSU_NEURAHACK_FINAL",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ALPHAMAN-0/NSU_NEURAHACK_FINAL CPU-only decision support for city water utilities. Ranks leak and Non-Revenue Water (NRW) prioritie"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "CPU-only decision support for city water utilities. Ranks leak and Non-Revenue Water (NRW) priorities per district by fusing night-flow trends, pressure, Bangla/English citizen reports and critical-site impact, with a human-in-the-loop case workflow. FastAPI + SQLite. NSUCEC NeuraHack 2026 Finals.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-04T15:47:43.625835",
+    "hash_id": "cd1715340377"
+  }
+]
