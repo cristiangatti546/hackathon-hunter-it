@@ -1,0 +1,318 @@
+[
+  {
+    "name": "JoahanMorales/upiixia-agentic-kit",
+    "url": "https://github.com/JoahanMorales/upiixia-agentic-kit",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "JoahanMorales/upiixia-agentic-kit The orchestration harness for multi-agent teams"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "The orchestration harness for multi-agent teams",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-05T16:15:46.361806",
+    "hash_id": "98183b494743"
+  },
+  {
+    "name": "sairam0424/sitesathi-voice-agent",
+    "url": "https://github.com/sairam0424/sitesathi-voice-agent",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "sairam0424/sitesathi-voice-agent SiteSathi: a voice co-pilot for maintenance technicians (Build with Ge"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "SiteSathi: a voice co-pilot for maintenance technicians (Build with Gemini prototype). Synthetic data only.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-05T16:15:46.361894",
+    "hash_id": "a93f19e099c4"
+  },
+  {
+    "name": "gonzaloleis/veld",
+    "url": "https://github.com/gonzaloleis/veld",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "gonzaloleis/veld AI compliance auditing for aerospace security documentation (EASA Part-IS). F1 0.843 on Airbus's hidden test set · IndesIA Hack 2026"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "AI compliance auditing for aerospace security documentation (EASA Part-IS). F1 0.843 on Airbus's hidden test set · IndesIA Hack 2026",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-05T16:15:46.361915",
+    "hash_id": "2e992c2b3aaa"
+  },
+  {
+    "name": "yu7dan/assay",
+    "url": "https://github.com/yu7dan/assay",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "yu7dan/assay assay measures what a Bittensor subnet's scoring rule pays under six scripted adversaries and an honest baseline, and keeps a dated record of the network. The line is ours: it reports"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "assay measures what a Bittensor subnet's scoring rule pays under six scripted adversaries and an honest baseline, and keeps a dated record of the network. The line is ours: it reports measurements, not verdicts.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-05T16:15:46.361935",
+    "hash_id": "e6cd621e2dba"
+  },
+  {
+    "name": "kartikagrawal2200/samajh",
+    "url": "https://github.com/kartikagrawal2200/samajh",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "kartikagrawal2200/samajh Explain any confusing document in Hinglish, Hindi and 5 more languages using"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Explain any confusing document in Hinglish, Hindi and 5 more languages using Gemini AI",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-05T16:15:46.361967",
+    "hash_id": "1a4b29c1dc82"
+  },
+  {
+    "name": "ImTani/barnaby-vibe-a-thon",
+    "url": "https://github.com/ImTani/barnaby-vibe-a-thon",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ImTani/barnaby-vibe-a-thon Barnaby: a voice-first butler for the software your business already runs. Built"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Barnaby: a voice-first butler for the software your business already runs. Built on Synapse for the 2nd Brain Labs x Geek Room Vibe-a-thon.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-05T16:15:46.361994",
+    "hash_id": "8ced8d758873"
+  },
+  {
+    "name": "eddii1/leash",
+    "url": "https://github.com/eddii1/leash",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [],
+    "prizes_cash": [
+      "eddii1/leash Leash: your agent can be fooled, your money can't. Payment mandates for AI shopping agents, enforced by Stripe and your bank (Open Bank Pr"
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Leash: your agent can be fooled, your money can't. Payment mandates for AI shopping agents, enforced by Stripe and your bank (Open Bank Project).",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-05T16:15:46.362010",
+    "hash_id": "306d84dc50e3"
+  },
+  {
+    "name": "arrnaya/AgentRIA",
+    "url": "https://github.com/arrnaya/AgentRIA",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "arrnaya/AgentRIA RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence o"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence on The Graph, Hedera x402, and ENSv2. Built for ETHGlobal Online 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-05T16:15:46.362046",
+    "hash_id": "7c2ce1af356c"
+  },
+  {
+    "name": "PrafullJ0shi/fairquote",
+    "url": "https://github.com/PrafullJ0shi/fairquote",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "PrafullJ0shi/fairquote Risk-limited market-making bot for the FairVenue TESTNET Bot Building Hackathon: quotes BTCUSDC around the mark wi",
+      "Venue TESTNET Bot Building Hackathon: quotes BTCUSDC around the mark with hard limits, a dead man's switch and a 72-hour watchdog. Python."
+    ],
+    "prizes_cash": [
+      "airquote Risk-limited market-making bot for the FairVenue TESTNET Bot Building Hackathon: quotes BTCUSDC around the mark with hard limits, a dead man's switch and a 72-hour watchdog. Python."
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Risk-limited market-making bot for the FairVenue TESTNET Bot Building Hackathon: quotes BTCUSDC around the mark with hard limits, a dead man's switch and a 72-hour watchdog. Python.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-05T16:15:46.362075",
+    "hash_id": "9adfa1ef0bfb"
+  },
+  {
+    "name": "aimanmalib/saraf",
+    "url": "https://github.com/aimanmalib/saraf",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "aimanmalib/saraf Reactive Omni Buildathon entry, Reactive Meets AI track."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Reactive Omni Buildathon entry, Reactive Meets AI track.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-05T16:15:46.362086",
+    "hash_id": "c63c45bccbfe"
+  },
+  {
+    "name": "Madmaxcoder2612/cordoubt",
+    "url": "https://github.com/Madmaxcoder2612/cordoubt",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Madmaxcoder2612/cordoubt Heart-rhythm screener with a signal-quality gate and a can't-tell rule, plus an offline browser lab. S",
+      "ll rule, plus an offline browser lab. Synthetic and open MIT-BIH data. Teaching demo, not a medical device."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Heart-rhythm screener with a signal-quality gate and a can't-tell rule, plus an offline browser lab. Synthetic and open MIT-BIH data. Teaching demo, not a medical device.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-05T16:15:46.362102",
+    "hash_id": "9edf4826fa85"
+  },
+  {
+    "name": "Solvro/web-hacknation-trop",
+    "url": "https://github.com/Solvro/web-hacknation-trop",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Solvro/web-hacknation-trop Tool for connecting scam ads into campaigns, built for NASK’s HackNation 202"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Tool for connecting scam ads into campaigns, built for NASK’s HackNation 2026 challenge.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-05T16:15:46.362151",
+    "hash_id": "598fa9f73bd6"
+  },
+  {
+    "name": "PhylippusRex/noctis",
+    "url": "https://github.com/PhylippusRex/noctis",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "PhylippusRex/noctis An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence. ",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-05T16:15:46.362164",
+    "hash_id": "25d84609e9a4"
+  }
+]
