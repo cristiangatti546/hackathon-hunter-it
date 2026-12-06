@@ -1,0 +1,316 @@
+[
+  {
+    "name": "jaidevk04/Audrey",
+    "url": "https://github.com/jaidevk04/Audrey",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      ", the speaking factory: a Gemini Live voice co-worker that turns spoken Hindi/Tamil-English floor requests into rule-checked, human-approved transactions in the plant's own systems."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Audrey, the speaking factory: a Gemini Live voice co-worker that turns spoken Hindi/Tamil-English floor requests into rule-checked, human-approved transactions in the plant's own systems.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-06T16:16:15.023122",
+    "hash_id": "3969cfa38bff"
+  },
+  {
+    "name": "nitya-prakash-pandey-2005/forgebench",
+    "url": "https://github.com/nitya-prakash-pandey-2005/forgebench",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "nitya-prakash-pandey-2005/forgebench Proof-carrying coding task factory: mints realistic software tasks (requirements, reference solution, hidde"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Proof-carrying coding task factory: mints realistic software tasks (requirements, reference solution, hidden tests) from any codebase and proves each one — fail-to-pass/pass-to-pass tests, mutation-scored tests, re-validated variants, local-LLM calibration and a byte-reproducible SWE-bench-style export.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-06T16:16:15.023198",
+    "hash_id": "f8d671733dc4"
+  },
+  {
+    "name": "elenalape/stock-market-radio",
+    "url": "https://github.com/elenalape/stock-market-radio",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "elenalape/stock-market-radio Stonks FM: radio that plays the market. Live music that follows the price, generated wit"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Stonks FM: radio that plays the market. Live music that follows the price, generated with Stable Audio 3.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-06T16:16:15.023233",
+    "hash_id": "d058d9d2db18"
+  },
+  {
+    "name": "Praveen-code28/Apex-Tutor",
+    "url": "https://github.com/Praveen-code28/Apex-Tutor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "-code28/Apex-Tutor Apex Tutor: A verifiable, zero-cost AI tutor built with LangGraph, local Ollama (RTX 5050), and NCERT RAG."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Apex Tutor: A verifiable, zero-cost AI tutor built with LangGraph, local Ollama (RTX 5050), and NCERT RAG.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-06T16:16:15.023261",
+    "hash_id": "d4ac0be661ba"
+  },
+  {
+    "name": "yehorm14/fire-sight",
+    "url": "https://github.com/yehorm14/fire-sight",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "yehorm14/fire-sight Glasgow fire-risk map: ward risk scores and dwelling-fire forecasts. FastAPI, React, Leaflet, pandas."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Glasgow fire-risk map: ward risk scores and dwelling-fire forecasts. FastAPI, React, Leaflet, pandas.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-06T16:16:15.023289",
+    "hash_id": "5cfa05e8e272"
+  },
+  {
+    "name": "thegoodengineers/qnx-porter",
+    "url": "https://github.com/thegoodengineers/qnx-porter",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "thegoodengineers/qnx-porter Agent that ports open-source C/C++ libraries to QNX 8.0, fixes build errors with reviewable patches, and proves each port with the library'"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Agent that ports open-source C/C++ libraries to QNX 8.0, fixes build errors with reviewable patches, and proves each port with the library's own tests on a QNX target",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-06T16:16:15.023319",
+    "hash_id": "a91967adbfdc"
+  },
+  {
+    "name": "AbdulAlharbi/exec-advisor",
+    "url": "https://github.com/AbdulAlharbi/exec-advisor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AbdulAlharbi/exec-advisor Multi-agent AI executive advisor: grounded findings, adversarial review, computed"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent AI executive advisor: grounded findings, adversarial review, computed change detection.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-06T16:16:15.023333",
+    "hash_id": "e11bf75076d6"
+  },
+  {
+    "name": "Prashant-thakur77/AccessCast",
+    "url": "https://github.com/Prashant-thakur77/AccessCast",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "with sounds, easy-read, and Hindi, Italian, Spanish, French and Portuguese versions. Gemma 4 31B on AMD Token Factory writes, code checks every line, a person approves."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "One video, made for every viewer: audio description (with extended description), captions with sounds, easy-read, and Hindi, Italian, Spanish, French and Portuguese versions. Gemma 4 31B on AMD Token Factory writes, code checks every line, a person approves.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-06T16:16:15.023371",
+    "hash_id": "ede96329151c"
+  },
+  {
+    "name": "akshay-mp/dukaanvaani-ai",
+    "url": "https://github.com/akshay-mp/dukaanvaani-ai",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "-driven ambient retail co-pilot built with Google ADK, Gemini Live API, Cloud Run, Firestore, Model Armor, and WhatsApp (Build with Google Gemini PS 2)"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "DukaanVaani AI — Voice-driven ambient retail co-pilot built with Google ADK, Gemini Live API, Cloud Run, Firestore, Model Armor, and WhatsApp (Build with Google Gemini PS 2)",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-06T16:16:15.023392",
+    "hash_id": "f3509976d274"
+  },
+  {
+    "name": "simonkruelle/Wuji-Quartet",
+    "url": "https://github.com/simonkruelle/Wuji-Quartet",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ruelle/Wuji-Quartet 🏆 Category winner (Elderly and Rehabilitation) and 3rd place overall, Leukerbad Robotics Carnival '26. Two Wuji Hand 2 robot hands play the piano and teach it to your fingers: a MI",
+      "simonkruelle/Wuji-Quartet 🏆 Category winner (Elderly and Rehabilitation) and 3rd place overall, Leukerbad Robotics Carni"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "🏆 Category winner (Elderly and Rehabilitation) and 3rd place overall, Leukerbad Robotics Carnival '26. Two Wuji Hand 2 robot hands play the piano and teach it to your fingers: a MIDI file in, a finger plan out, found by sampling-based trajectory optimisation in MuJoCo.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-06T16:16:15.023431",
+    "hash_id": "3c32077dde07"
+  },
+  {
+    "name": "carl-pla/hackathon-contact-routing-automl",
+    "url": "https://github.com/carl-pla/hackathon-contact-routing-automl",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "carl-pla/hackathon-contact-routing-automl 🤖 Claude-Code-Plugin für AutoML auf Tabellen: CSV rein → Mo"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "🤖 Claude-Code-Plugin für AutoML auf Tabellen: CSV rein → Modell + Vorhersagen raus. 3 Skills (setup · train · evaluate), LightGBM/XGBoost, lokal & ohne LLM-Kosten im Kern.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-06T16:16:15.023450",
+    "hash_id": "2801a7d6a308"
+  },
+  {
+    "name": "arrnaya/AgentRIA",
+    "url": "https://github.com/arrnaya/AgentRIA",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "arrnaya/AgentRIA RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence o"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence on The Graph, Hedera x402, and ENSv2. Built for ETHGlobal Online 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-06T16:16:15.023467",
+    "hash_id": "a6c97414a73c"
+  },
+  {
+    "name": "MARCIZOS/fairfix",
+    "url": "https://github.com/MARCIZOS/fairfix",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "MARCIZOS/fairfix A second opinion on your vehicle service bill before you pay. Reads the bill and est",
+      "against the official service schedule, comparable part prices and recall data, and drafts a neutral question for the service advisor. Shows the rule and evidence behind every result."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A second opinion on your vehicle service bill before you pay. Reads the bill and estimate line by line, checks each item against the official service schedule, comparable part prices and recall data, and drafts a neutral question for the service advisor. Shows the rule and evidence behind every result.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-06T16:16:15.023489",
+    "hash_id": "79df9fcf2283"
+  }
+]
