@@ -1,0 +1,366 @@
+[
+  {
+    "name": "1919-14/ASHA-Voice",
+    "url": "https://github.com/1919-14/ASHA-Voice",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "1919-14/ASHA-Voice Voice-first health records for India's ASHA workers. Speak a home visit, hear back only the uncertain fields, correct by voice. Confidence-gated read-back; Hindi, English and"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Voice-first health records for India's ASHA workers. Speak a home visit, hear back only the uncertain fields, correct by voice. Confidence-gated read-back; Hindi, English and Hinglish. Built for Scaler x Wispr Flow \"India Runs on Voice\".",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-08T19:26:05.866644",
+    "hash_id": "0f36a8eaa909"
+  },
+  {
+    "name": "neevmodh/haanji-voice",
+    "url": "https://github.com/neevmodh/haanji-voice",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "vmodh/haanji-voice HaanJi: multilingual inbound voice agent for banking (Hindi, English, Hinglish, Marathi, Gujarati). The AI talks, the Policy Gate decides. Live demo, 276 tests, 0 control violations"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "HaanJi: multilingual inbound voice agent for banking (Hindi, English, Hinglish, Marathi, Gujarati). The AI talks, the Policy Gate decides. Live demo, 276 tests, 0 control violations. AUreka by AU Small Finance Bank, Track 3.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-08T19:26:05.866708",
+    "hash_id": "c89ce59ab3a8"
+  },
+  {
+    "name": "yahyaibr/QDay-TrustPay",
+    "url": "https://github.com/yahyaibr/QDay-TrustPay",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "yahyaibr/QDay-TrustPay Secure agentic commerce on QDay Aevum — autonomous tUSD8 payments, scoped smart accounts, escrow and AI-assisted fraud detection."
+    ],
+    "prizes_cash": [
+      "yahyaibr/QDay-TrustPay Secure agentic commerce on QDay Aevum — autonomous tUSD8 payments, scoped smart accounts, escrow and AI-assisted fraud detection."
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Secure agentic commerce on QDay Aevum — autonomous tUSD8 payments, scoped smart accounts, escrow and AI-assisted fraud detection.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-08T19:26:05.866733",
+    "hash_id": "8909ce9c844b"
+  },
+  {
+    "name": "Aya-Jmd/cascade-lab",
+    "url": "https://github.com/Aya-Jmd/cascade-lab",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Aya-Jmd/cascade-lab Relate-native prediction-market stress tests with Antinuous, evidence-overlap audits, portable graph replays and signed foreca"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Relate-native prediction-market stress tests with Antinuous, evidence-overlap audits, portable graph replays and signed forecasts",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-08T19:26:05.866748",
+    "hash_id": "c7035d6ddaf7"
+  },
+  {
+    "name": "jkrgS/receipts",
+    "url": "https://github.com/jkrgS/receipts",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "jkrgS/receipts A learning path that checks its own homework: each step is ticked off by the code you commit. Python 3.1"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A learning path that checks its own homework: each step is ticked off by the code you commit. Python 3.13 CLI, built for the Proxify hackathon.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-08T19:26:05.866770",
+    "hash_id": "c4e189630387"
+  },
+  {
+    "name": "YixiaJack/hardware-hackathon-works",
+    "url": "https://github.com/YixiaJack/hardware-hackathon-works",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "YixiaJack/hardware-hackathon-works 自动收录全球硬件/机器人/具身交互黑客松里最有意思的作品 · Auto-updating gallery of hardware hackathon p",
+      "YixiaJack/hardware-hackathon-works 自动收录全球硬件/机器人/具身交互黑客松里最有意思的作品 · Auto-updating gallery of hardware hackathon"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "自动收录全球硬件/机器人/具身交互黑客松里最有意思的作品 · Auto-updating gallery of hardware hackathon projects, tagged on six dimensions",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-08T19:26:05.866786",
+    "hash_id": "87c3f4897b52"
+  },
+  {
+    "name": "preettaneja/sakshi",
+    "url": "https://github.com/preettaneja/sakshi",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "preettaneja/sakshi A public proof ledger for public assets: offline-first, device-signed, hash-chained inspection records anyone can verify."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A public proof ledger for public assets: offline-first, device-signed, hash-chained inspection records anyone can verify.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-08T19:26:05.866812",
+    "hash_id": "79f9c3965af9"
+  },
+  {
+    "name": "Dharshini0806/Sentinel-AI",
+    "url": "https://github.com/Dharshini0806/Sentinel-AI",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Dharshini0806/Sentinel-AI Privacy-preserving multi-agent AI platform for cross-bank mule account detec"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Privacy-preserving multi-agent AI platform for cross-bank mule account detection using federated intelligence and explainable AI.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-08T19:26:05.866827",
+    "hash_id": "c41e5b93cf54"
+  },
+  {
+    "name": "RaceeyXo/halflife-core",
+    "url": "https://github.com/RaceeyXo/halflife-core",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "RaceeyXo/halflife-core Actuarial life table for Solana tokens: survival analysis on CoinGecko API data. Long Tail hackathon."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Actuarial life table for Solana tokens: survival analysis on CoinGecko API data. Long Tail hackathon.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-08T19:26:05.866839",
+    "hash_id": "46358348758f"
+  },
+  {
+    "name": "eceiremsas/WFEO-ResiRoute",
+    "url": "https://github.com/eceiremsas/WFEO-ResiRoute",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "eceiremsas/WFEO-ResiRoute Vehicle-class-aware road passability and emergency access decision support for disasters, from open satellite data."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Vehicle-class-aware road passability and emergency access decision support for disasters, from open satellite data. WFEO Hackathon 2027, Challenge 4.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-08T19:26:05.866854",
+    "hash_id": "553afaac6c6f"
+  },
+  {
+    "name": "DharmikGohil013/CropSense-GCET",
+    "url": "https://github.com/DharmikGohil013/CropSense-GCET",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "DharmikGohil013/CropSense-GCET CropSense-GCET"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "CropSense-GCET",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-08T19:26:05.866862",
+    "hash_id": "60f920075083"
+  },
+  {
+    "name": "DharmikGohil013/Daiict_HackOUT",
+    "url": "https://github.com/DharmikGohil013/Daiict_HackOUT",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "DharmikGohil013/Daiict_HackOUT Daiict_HackOUT"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Daiict_HackOUT",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-08T19:26:05.866879",
+    "hash_id": "6a653f9ce329"
+  },
+  {
+    "name": "AbdulAlharbi/exec-advisor",
+    "url": "https://github.com/AbdulAlharbi/exec-advisor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AbdulAlharbi/exec-advisor Multi-agent AI executive advisor: grounded findings, adversarial review, computed"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent AI executive advisor: grounded findings, adversarial review, computed change detection.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-08T19:26:05.866891",
+    "hash_id": "c0434664b8f7"
+  },
+  {
+    "name": "yehorm14/fire-sight",
+    "url": "https://github.com/yehorm14/fire-sight",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "yehorm14/fire-sight Glasgow fire-risk map: ward risk scores and dwelling-fire forecasts. FastAPI, React, Leaflet, pandas."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Glasgow fire-risk map: ward risk scores and dwelling-fire forecasts. FastAPI, React, Leaflet, pandas.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-08T19:26:05.866912",
+    "hash_id": "6592868eaf0f"
+  },
+  {
+    "name": "Trestle-DeFi/warden",
+    "url": "https://github.com/Trestle-DeFi/warden",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Trestle-DeFi/warden Pre-flight policy and payment guard agent built with OpenMinion 0.1—audits x402 payment reques",
+      "Fi/warden Pre-flight policy and payment guard agent built with OpenMinion 0.1—audits x402 payment requests and external tool calls before an AI agent executes them, pairing deterministic Python checks"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Pre-flight policy and payment guard agent built with OpenMinion 0.1—audits x402 payment requests and external tool calls before an AI agent executes them, pairing deterministic Python checks with structured verdicts and SDK telemetry.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-08T19:26:05.866944",
+    "hash_id": "df413482e89b"
+  }
+]
