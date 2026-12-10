@@ -1,0 +1,386 @@
+[
+  {
+    "name": "ahmedalsharqwi2-gif/draftdna",
+    "url": "https://github.com/ahmedalsharqwi2-gif/draftdna",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ahmedalsharqwi2-gif/draftdna DraftDNA: evidence-driven LoL macro scouting, opponent analysis and Fearless dra"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "DraftDNA: evidence-driven LoL macro scouting, opponent analysis and Fearless draft management workspace. Cloud9 x JetBrains Sky's The Limit Hackathon 2026 entry. All data synthetic.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-10T23:56:20.870115",
+    "hash_id": "02245bba2fa4"
+  },
+  {
+    "name": "eceiremsas/WFEO-ResiRoute",
+    "url": "https://github.com/eceiremsas/WFEO-ResiRoute",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "eceiremsas/WFEO-ResiRoute Vehicle-class-aware road passability and emergency access decision support for disasters, from open satellite data."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Vehicle-class-aware road passability and emergency access decision support for disasters, from open satellite data. WFEO Hackathon 2027, Challenge 4.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-10T23:56:20.870169",
+    "hash_id": "8a8e0011ab2b"
+  },
+  {
+    "name": "Nazevoip/liquidity-mirage",
+    "url": "https://github.com/Nazevoip/liquidity-mirage",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "How much of the liquidity Solana pools report is really there? Daily onchain check with CoinGecko market prices."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "How much of the liquidity Solana pools report is really there? Daily onchain check with CoinGecko market prices.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-10T23:56:20.870186",
+    "hash_id": "789f8b79f701"
+  },
+  {
+    "name": "yuk1-kondo/understand-me",
+    "url": "https://github.com/yuk1-kondo/understand-me",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "yuk1-kondo/understand-me Live captions with teach-back comprehension checks for Even Realities G2 smart glasses — an accessibility app for deaf and hard-of-hearing users, built at the Even Realities h"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Live captions with teach-back comprehension checks for Even Realities G2 smart glasses — an accessibility app for deaf and hard-of-hearing users, built at the Even Realities hackathon.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-10T23:56:20.870211",
+    "hash_id": "6c275137c6a7"
+  },
+  {
+    "name": "preettaneja/sakshi",
+    "url": "https://github.com/preettaneja/sakshi",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "preettaneja/sakshi A public proof ledger for public assets: offline-first, device-signed, hash-chained inspection records anyone can verify."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A public proof ledger for public assets: offline-first, device-signed, hash-chained inspection records anyone can verify.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-10T23:56:20.870226",
+    "hash_id": "0168e1dd67bd"
+  },
+  {
+    "name": "Jalil-g/Posely",
+    "url": "https://github.com/Jalil-g/Posely",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "os: an Expo camera app that reads your pose with MediaPipe and overlays a suggested pose from a library of 895 reference poses. Hackathon project."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Pose coach for photos: an Expo camera app that reads your pose with MediaPipe and overlays a suggested pose from a library of 895 reference poses. Hackathon project.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-10T23:56:20.870253",
+    "hash_id": "08c07242cfec"
+  },
+  {
+    "name": "gafnts/factored-hackathon-2026-faro",
+    "url": "https://github.com/gafnts/factored-hackathon-2026-faro",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "gafnts/factored-hackathon-2026-faro Faro, a card support agent in Spanish and Portuguese. It explains what the records say, blocks a"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Faro, a card support agent in Spanish and Portuguese. It explains what the records say, blocks a card only when its holder confirms, and hands off to a person with a structured case file",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-10T23:56:20.870284",
+    "hash_id": "8fc390b2d992"
+  },
+  {
+    "name": "aayushs-edu/rehearsal-fleet",
+    "url": "https://github.com/aayushs-edu/rehearsal-fleet",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "aayushs-edu/rehearsal-fleet Before your agent touches the real world, it rehearses in 200 copies of it. Relate by Ne"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Before your agent touches the real world, it rehearses in 200 copies of it. Relate by Neo4j hackathon.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-10T23:56:20.870299",
+    "hash_id": "633cec6ea520"
+  },
+  {
+    "name": "JoahanMorales/upiixia-agentic-kit",
+    "url": "https://github.com/JoahanMorales/upiixia-agentic-kit",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "JoahanMorales/upiixia-agentic-kit The orchestration harness for multi-agent teams"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "The orchestration harness for multi-agent teams",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-10T23:56:20.870312",
+    "hash_id": "1c2616433622"
+  },
+  {
+    "name": "atomicbyte2-ai/solana-survival-report",
+    "url": "https://github.com/atomicbyte2-ai/solana-survival-report",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "new Solana tokens live? Hourly open-data survival report built on CoinGecko onchain data + Solana RPC."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "How long do new Solana tokens live? Hourly open-data survival report built on CoinGecko onchain data + Solana RPC.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-10T23:56:20.870326",
+    "hash_id": "b37c1d433911"
+  },
+  {
+    "name": "arrnaya/AgentRIA",
+    "url": "https://github.com/arrnaya/AgentRIA",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "arrnaya/AgentRIA RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence o"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence on The Graph, Hedera x402, and ENSv2. Built for ETHGlobal Online 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-10T23:56:20.870344",
+    "hash_id": "fc8c9162f0ff"
+  },
+  {
+    "name": "sumairanooruddin786-droid/Sahulat-AI-Concierge",
+    "url": "https://github.com/sumairanooruddin786-droid/Sahulat-AI-Concierge",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "at-AI-Concierge Multi-agent AI concierge for household services (Sahulat) with confirmation gate, guardrails and eval. FemHack 2026 AI&DS Final."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent AI concierge for household services (Sahulat) with confirmation gate, guardrails and eval. FemHack 2026 AI&DS Final.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-10T23:56:20.870369",
+    "hash_id": "ea7207e2b833"
+  },
+  {
+    "name": "PhylippusRex/noctis",
+    "url": "https://github.com/PhylippusRex/noctis",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "PhylippusRex/noctis An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence. ",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-10T23:56:20.870397",
+    "hash_id": "bb793bf90f91"
+  },
+  {
+    "name": "Prashant-thakur77/AccessCast",
+    "url": "https://github.com/Prashant-thakur77/AccessCast",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "with sounds, easy-read, and Hindi, Italian, Spanish, French and Portuguese versions. Gemma 4 31B on AMD Token Factory writes, code checks every line, a person approves."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "One video, made for every viewer: audio description (with extended description), captions with sounds, easy-read, and Hindi, Italian, Spanish, French and Portuguese versions. Gemma 4 31B on AMD Token Factory writes, code checks every line, a person approves.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-10T23:56:20.870436",
+    "hash_id": "641b87e939f0"
+  },
+  {
+    "name": "IamHarrie-Labs/hanko",
+    "url": "https://github.com/IamHarrie-Labs/hanko",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "IamHarrie-Labs/hanko An agent that files receipts. RYO-CHAN Hackathon 2026."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "An agent that files receipts. RYO-CHAN Hackathon 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-10T23:56:20.870447",
+    "hash_id": "1aa48ecd2e3a"
+  },
+  {
+    "name": "RaceeyXo/halflife-core",
+    "url": "https://github.com/RaceeyXo/halflife-core",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "RaceeyXo/halflife-core Actuarial life table for Solana tokens: survival analysis on CoinGecko API data. Long Tail hackathon."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Actuarial life table for Solana tokens: survival analysis on CoinGecko API data. Long Tail hackathon.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-10T23:56:20.870458",
+    "hash_id": "57d196cb88f6"
+  }
+]
