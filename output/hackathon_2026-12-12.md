@@ -1,147 +1,157 @@
 # 🏆 Hackathon Italia - 2026-12-12
 
-*Generato automaticamente il 12/12/2026 00:22*
+*Generato automaticamente il 12/12/2026 22:59*
 
-**Totale rilevanti: 12**
+**Totale rilevanti: 16**
 
 ---
 
-## 1. ahmedalsharqwi2-gif/draftdna
+## 1. HackOdisha-6-0/Super-Monjed
 
 - **Fonte**: github
-- **URL**: [https://github.com/ahmedalsharqwi2-gif/draftdna](https://github.com/ahmedalsharqwi2-gif/draftdna)
+- **URL**: [https://github.com/HackOdisha-6-0/Super-Monjed](https://github.com/HackOdisha-6-0/Super-Monjed)
 - **Luogo**: Online / Italia
 - **Team**: 1-5
 - **Eleggibilità**: Open
 - **🎁 Premi Hardware**:
-  - ahmedalsharqwi2-gif/draftdna DraftDNA: evidence-driven LoL macro scouting, opponent analysis and Fearless dra
+  - HackOdisha-6-0/Super-Monjed Super MONJED combines disaster early warning, community rescue, and healthcare guidance in one integrated React and FastAPI platform
 - **Tag**: github, open-source
 
 ---
 
-## 2. Lucumax/nudge-alexa-voice-shopping-assistant
+## 2. tarikyzco/JamDeck
 
 - **Fonte**: github
-- **URL**: [https://github.com/Lucumax/nudge-alexa-voice-shopping-assistant](https://github.com/Lucumax/nudge-alexa-voice-shopping-assistant)
+- **URL**: [https://github.com/tarikyzco/JamDeck](https://github.com/tarikyzco/JamDeck)
 - **Luogo**: Online / Italia
 - **Team**: 1-5
 - **Eleggibilità**: Open
 - **🎁 Premi Hardware**:
-  - sistant Nudge: a simulated Alexa+ voice shopping assistant (MCP, Python) that asks before it buys, earns autonomy one approval at a time, and leaves signed, verifiable receipts. MIT.
+  - tarikyzco/JamDeck JamDeck — Game Jam Manager: free all-in-one Windows app for running game jams & hackathons. i
+  - app for running game jams & hackathons. itch.io submission download, on-stage presentation, online phone voting (QR), results ceremony, and a 48-hour OBS countdown timer. GPL-3.0.
+  - tarikyzco/JamDeck JamDeck — Game Jam Manager: free all-in-one Windows app for running game jams & hac
 - **Tag**: github, open-source
 
 ---
 
-## 3. Lucumax/countersign
+## 3. Rafael-Boaro/cofre-estoque-inteligente
 
 - **Fonte**: github
-- **URL**: [https://github.com/Lucumax/countersign](https://github.com/Lucumax/countersign)
+- **URL**: [https://github.com/Rafael-Boaro/cofre-estoque-inteligente](https://github.com/Rafael-Boaro/cofre-estoque-inteligente)
 - **Luogo**: Online / Italia
 - **Team**: 1-5
 - **Eleggibilità**: Open
 - **🎁 Premi Hardware**:
-  - Lucumax/countersign An AI purchasing agent on Meta's Muse Spark prepares payments; a person releases them. Sandbox money, chained receipts, MIT.
-- **💰 Premi Cash**:
-  - sign An AI purchasing agent on Meta's Muse Spark prepares payments; a person releases them. Sandbox money, chained receipts, MIT.
+  - Rafael-Boaro/cofre-estoque-inteligente Sistema de controle de estoque inteligente e previsao de demanda para
 - **Tag**: github, open-source
 
 ---
 
-## 4. DarshanScripts/reel-lab
+## 4. AliAA1444/CrowdFlow-Hackathon
 
 - **Fonte**: github
-- **URL**: [https://github.com/DarshanScripts/reel-lab](https://github.com/DarshanScripts/reel-lab)
+- **URL**: [https://github.com/AliAA1444/CrowdFlow-Hackathon](https://github.com/AliAA1444/CrowdFlow-Hackathon)
 - **Luogo**: Online / Italia
 - **Team**: 1-5
 - **Eleggibilità**: Open
 - **🎁 Premi Hardware**:
-  - DarshanScripts/reel-lab Turns a question into a one-minute animated video with narration, sources, an
-  - DarshanScripts/reel-lab Turns a question into a one-minute animated video with narration, sources, and editable scenes.
+  - 0): stadium crowd counts from video with YOLOv8, rule-based safety and crowd-flow agents, ops dashboard and AR/EN fan app.
 - **Tag**: github, open-source
 
 ---
 
-## 5. DarshanScripts/pecal-pulse
+## 5. HackOdisha-6-0/MONJED
 
 - **Fonte**: github
-- **URL**: [https://github.com/DarshanScripts/pecal-pulse](https://github.com/DarshanScripts/pecal-pulse)
+- **URL**: [https://github.com/HackOdisha-6-0/MONJED](https://github.com/HackOdisha-6-0/MONJED)
 - **Luogo**: Online / Italia
 - **Team**: 1-5
 - **Eleggibilità**: Open
 - **🎁 Premi Hardware**:
-  - DarshanScripts/pecal-pulse Turns calibration records into sales forecasts, ranked customer accounts,
+  - HackOdisha-6-0/MONJED AI-powered multi-hazard early warning and disaster resilience platform for flood and earthquake risk, accessible alerts,
 - **Tag**: github, open-source
 
 ---
 
-## 6. arrnaya/AgentRIA
+## 6. goolars/ready
 
 - **Fonte**: github
-- **URL**: [https://github.com/arrnaya/AgentRIA](https://github.com/arrnaya/AgentRIA)
+- **URL**: [https://github.com/goolars/ready](https://github.com/goolars/ready)
 - **Luogo**: Online / Italia
 - **Team**: 1-5
 - **Eleggibilità**: Open
 - **🎁 Premi Hardware**:
-  - arrnaya/AgentRIA RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence o
+  - goolars/ready (Hackathon: NY HACKS 2026) Identify your strongest work style. Ready assesses both your EE
 - **Tag**: github, open-source
 
 ---
 
-## 7. raunakpandey1/goingonce
+## 7. ishan5608/Billbo
 
 - **Fonte**: github
-- **URL**: [https://github.com/raunakpandey1/goingonce](https://github.com/raunakpandey1/goingonce)
+- **URL**: [https://github.com/ishan5608/Billbo](https://github.com/ishan5608/Billbo)
 - **Luogo**: Online / Italia
 - **Team**: 1-5
 - **Eleggibilità**: Open
 - **🎁 Premi Hardware**:
-  - raunakpandey1/goingonce An agentic platform for automotive dealers to match cars with buyers, negotiate and close sales, and move fleet vehicles to where demand is strongest.
+  - ishan5608/Billbo WhatsApp AI agents that prepare GST paperwork for micro businesses — Tech4Bharat (GAVS Hackathon 2026)
 - **Tag**: github, open-source
 
 ---
 
-## 8. PhylippusRex/noctis
+## 8. AbdulAlharbi/exec-advisor
 
 - **Fonte**: github
-- **URL**: [https://github.com/PhylippusRex/noctis](https://github.com/PhylippusRex/noctis)
+- **URL**: [https://github.com/AbdulAlharbi/exec-advisor](https://github.com/AbdulAlharbi/exec-advisor)
 - **Luogo**: Online / Italia
 - **Team**: 1-5
 - **Eleggibilità**: Open
 - **🎁 Premi Hardware**:
-  - PhylippusRex/noctis An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence.
+  - AbdulAlharbi/exec-advisor Multi-agent AI executive advisor: grounded findings, adversarial review, computed
 - **Tag**: github, open-source
 
 ---
 
-## 9. pgreyy/overhang
+## 9. MogaVlad/AgentArchitect
 
 - **Fonte**: github
-- **URL**: [https://github.com/pgreyy/overhang](https://github.com/pgreyy/overhang)
+- **URL**: [https://github.com/MogaVlad/AgentArchitect](https://github.com/MogaVlad/AgentArchitect)
 - **Luogo**: Online / Italia
 - **Team**: 1-5
 - **Eleggibilità**: Open
 - **🎁 Premi Hardware**:
-  - pgreyy/overhang Flags Solana tokens whose perp open interest dwarfs the spot money needed to move price 2%, with devnet memo stamps and a public scorecard. Data fr
-- **💰 Premi Cash**:
-  - pgreyy/overhang Flags Solana tokens whose perp open interest dwarfs the spot money needed to move price 2%, with devnet memo stamps and a public scorecard. Data from CoinGecko.
+  - MogaVlad/AgentArchitect Our PoliHack v.19 entry for "apps that encourage AI adoption": structured AI agents that r
 - **Tag**: github, open-source
 
 ---
 
-## 10. HillaryIkhais/RIFT
+## 10. harshitjain25/settle-atlanta
 
 - **Fonte**: github
-- **URL**: [https://github.com/HillaryIkhais/RIFT](https://github.com/HillaryIkhais/RIFT)
+- **URL**: [https://github.com/harshitjain25/settle-atlanta](https://github.com/harshitjain25/settle-atlanta)
 - **Luogo**: Online / Italia
 - **Team**: 1-5
 - **Eleggibilità**: Open
 - **🎁 Premi Hardware**:
-  - HillaryIkhais/RIFT RIFT-QNX — QNX 8.0 resource-manager incident replay & assurance: capture, freeze, rep
+  - harshitjain25/settle-atlanta Settle Atlanta: tells newcomers which city, county and school district t
 - **Tag**: github, open-source
 
 ---
 
-## 11. atomicbyte2-ai/solana-survival-report
+## 11. kadian-arch/checkam
+
+- **Fonte**: github
+- **URL**: [https://github.com/kadian-arch/checkam](https://github.com/kadian-arch/checkam)
+- **Luogo**: Online / Italia
+- **Team**: 1-5
+- **Eleggibilità**: Open
+- **🎁 Premi Hardware**:
+  - kadian-arch/checkam Free scam checker for Cameroon in English and French. Checks suspicious messages agains
+- **Tag**: github, open-source
+
+---
+
+## 12. atomicbyte2-ai/solana-survival-report
 
 - **Fonte**: github
 - **URL**: [https://github.com/atomicbyte2-ai/solana-survival-report](https://github.com/atomicbyte2-ai/solana-survival-report)
@@ -154,16 +164,56 @@
 
 ---
 
-## 12. David-Dra/localhack-kit
+## 13. arrnaya/AgentRIA
 
 - **Fonte**: github
-- **URL**: [https://github.com/David-Dra/localhack-kit](https://github.com/David-Dra/localhack-kit)
+- **URL**: [https://github.com/arrnaya/AgentRIA](https://github.com/arrnaya/AgentRIA)
 - **Luogo**: Online / Italia
 - **Team**: 1-5
 - **Eleggibilità**: Open
 - **🎁 Premi Hardware**:
-  - David-Dra/localhack-kit Homebase: a private inbox agent that runs on your AMD Ryzen AI laptop. Built on localhack-kit, a starter kit for local AI apps with Lemonade.
-  - Homebase: a private inbox agent that runs on your AMD Ryzen AI laptop. Built on localhack-kit, a starter kit for local AI apps with Lemonade.
+  - arrnaya/AgentRIA RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence o
+- **Tag**: github, open-source
+
+---
+
+## 14. xkreyss-arch/hour-zero-solana
+
+- **Fonte**: github
+- **URL**: [https://github.com/xkreyss-arch/hour-zero-solana](https://github.com/xkreyss-arch/hour-zero-solana)
+- **Luogo**: Online / Italia
+- **Team**: 1-5
+- **Eleggibilità**: Open
+- **🎁 Premi Hardware**:
+  - xkreyss-arch/hour-zero-solana Hour Zero: 65 hours later, only 4 of 489 Solana pools still clear the alive ba
+- **💰 Premi Cash**:
+  - ro-solana Hour Zero: 65 hours later, only 4 of 489 Solana pools still clear the alive bar (reserve ≥$1,000, 24h volume ≥$10, ≥2 trades). Six snapshots pooled Δ1h +4.91pp as of 13 Dec (one refresh +20.
+- **Tag**: github, open-source
+
+---
+
+## 15. richardcanina-ux/wifi-block-checker
+
+- **Fonte**: github
+- **URL**: [https://github.com/richardcanina-ux/wifi-block-checker](https://github.com/richardcanina-ux/wifi-block-checker)
+- **Luogo**: Online / Italia
+- **Team**: 1-5
+- **Eleggibilità**: Open
+- **🎁 Premi Hardware**:
+  - richardcanina-ux/wifi-block-checker Find which websites a network's content filter blocks, and generate
+- **Tag**: github, open-source
+
+---
+
+## 16. PhylippusRex/noctis
+
+- **Fonte**: github
+- **URL**: [https://github.com/PhylippusRex/noctis](https://github.com/PhylippusRex/noctis)
+- **Luogo**: Online / Italia
+- **Team**: 1-5
+- **Eleggibilità**: Open
+- **🎁 Premi Hardware**:
+  - PhylippusRex/noctis An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence.
 - **Tag**: github, open-source
 
 ---

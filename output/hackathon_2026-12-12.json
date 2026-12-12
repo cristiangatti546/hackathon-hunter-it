@@ -1,7 +1,7 @@
 [
   {
-    "name": "ahmedalsharqwi2-gif/draftdna",
-    "url": "https://github.com/ahmedalsharqwi2-gif/draftdna",
+    "name": "HackOdisha-6-0/Super-Monjed",
+    "url": "https://github.com/HackOdisha-6-0/Super-Monjed",
     "source": "github",
     "start_date": null,
     "end_date": null,
@@ -9,23 +9,23 @@
     "location": "Online / Italia",
     "format": "Hackathon",
     "prizes_hardware": [
-      "ahmedalsharqwi2-gif/draftdna DraftDNA: evidence-driven LoL macro scouting, opponent analysis and Fearless dra"
+      "HackOdisha-6-0/Super-Monjed Super MONJED combines disaster early warning, community rescue, and healthcare guidance in one integrated React and FastAPI platform"
     ],
     "prizes_cash": [],
     "prizes_other": [],
     "team_size": "1-5",
     "eligibility": "Open",
-    "description": "DraftDNA: evidence-driven LoL macro scouting, opponent analysis and Fearless draft management workspace. Cloud9 x JetBrains Sky's The Limit Hackathon 2026 entry. All data synthetic.",
+    "description": "Super MONJED combines disaster early warning, community rescue, and healthcare guidance in one integrated React and FastAPI platform.",
     "tags": [
       "github",
       "open-source"
     ],
-    "scraped_at": "2026-12-12T00:22:11.249270",
-    "hash_id": "1a616201cd8d"
+    "scraped_at": "2026-12-12T22:59:51.370445",
+    "hash_id": "7313bbba9335"
   },
   {
-    "name": "Lucumax/nudge-alexa-voice-shopping-assistant",
-    "url": "https://github.com/Lucumax/nudge-alexa-voice-shopping-assistant",
+    "name": "tarikyzco/JamDeck",
+    "url": "https://github.com/tarikyzco/JamDeck",
     "source": "github",
     "start_date": null,
     "end_date": null,
@@ -33,23 +33,25 @@
     "location": "Online / Italia",
     "format": "Hackathon",
     "prizes_hardware": [
-      "sistant Nudge: a simulated Alexa+ voice shopping assistant (MCP, Python) that asks before it buys, earns autonomy one approval at a time, and leaves signed, verifiable receipts. MIT."
+      "tarikyzco/JamDeck JamDeck — Game Jam Manager: free all-in-one Windows app for running game jams & hackathons. i",
+      "app for running game jams & hackathons. itch.io submission download, on-stage presentation, online phone voting (QR), results ceremony, and a 48-hour OBS countdown timer. GPL-3.0.",
+      "tarikyzco/JamDeck JamDeck — Game Jam Manager: free all-in-one Windows app for running game jams & hac"
     ],
     "prizes_cash": [],
     "prizes_other": [],
     "team_size": "1-5",
     "eligibility": "Open",
-    "description": "Nudge: a simulated Alexa+ voice shopping assistant (MCP, Python) that asks before it buys, earns autonomy one approval at a time, and leaves signed, verifiable receipts. MIT.",
+    "description": "JamDeck — Game Jam Manager: free all-in-one Windows app for running game jams & hackathons. itch.io submission download, on-stage presentation, online phone voting (QR), results ceremony, and a 48-hour OBS countdown timer. GPL-3.0.",
     "tags": [
       "github",
       "open-source"
     ],
-    "scraped_at": "2026-12-12T00:22:11.249334",
-    "hash_id": "0c02b0741983"
+    "scraped_at": "2026-12-12T22:59:51.370591",
+    "hash_id": "dab2b69e3ffa"
   },
   {
-    "name": "Lucumax/countersign",
-    "url": "https://github.com/Lucumax/countersign",
+    "name": "Rafael-Boaro/cofre-estoque-inteligente",
+    "url": "https://github.com/Rafael-Boaro/cofre-estoque-inteligente",
     "source": "github",
     "start_date": null,
     "end_date": null,
@@ -57,50 +59,23 @@
     "location": "Online / Italia",
     "format": "Hackathon",
     "prizes_hardware": [
-      "Lucumax/countersign An AI purchasing agent on Meta's Muse Spark prepares payments; a person releases them. Sandbox money, chained receipts, MIT."
-    ],
-    "prizes_cash": [
-      "sign An AI purchasing agent on Meta's Muse Spark prepares payments; a person releases them. Sandbox money, chained receipts, MIT."
-    ],
-    "prizes_other": [],
-    "team_size": "1-5",
-    "eligibility": "Open",
-    "description": "An AI purchasing agent on Meta's Muse Spark prepares payments; a person releases them. Sandbox money, chained receipts, MIT.",
-    "tags": [
-      "github",
-      "open-source"
-    ],
-    "scraped_at": "2026-12-12T00:22:11.249351",
-    "hash_id": "b901d3fd6f42"
-  },
-  {
-    "name": "DarshanScripts/reel-lab",
-    "url": "https://github.com/DarshanScripts/reel-lab",
-    "source": "github",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "location": "Online / Italia",
-    "format": "Hackathon",
-    "prizes_hardware": [
-      "DarshanScripts/reel-lab Turns a question into a one-minute animated video with narration, sources, an",
-      "DarshanScripts/reel-lab Turns a question into a one-minute animated video with narration, sources, and editable scenes."
+      "Rafael-Boaro/cofre-estoque-inteligente Sistema de controle de estoque inteligente e previsao de demanda para"
     ],
     "prizes_cash": [],
     "prizes_other": [],
     "team_size": "1-5",
     "eligibility": "Open",
-    "description": "Turns a question into a one-minute animated video with narration, sources, and editable scenes.",
+    "description": "Sistema de controle de estoque inteligente e previsao de demanda para cofre refrigerado de medicamentos de alto custo",
     "tags": [
       "github",
       "open-source"
     ],
-    "scraped_at": "2026-12-12T00:22:11.249409",
-    "hash_id": "edaf681235d3"
+    "scraped_at": "2026-12-12T22:59:51.370612",
+    "hash_id": "f15a228c9c3e"
   },
   {
-    "name": "DarshanScripts/pecal-pulse",
-    "url": "https://github.com/DarshanScripts/pecal-pulse",
+    "name": "AliAA1444/CrowdFlow-Hackathon",
+    "url": "https://github.com/AliAA1444/CrowdFlow-Hackathon",
     "source": "github",
     "start_date": null,
     "end_date": null,
@@ -108,23 +83,23 @@
     "location": "Online / Italia",
     "format": "Hackathon",
     "prizes_hardware": [
-      "DarshanScripts/pecal-pulse Turns calibration records into sales forecasts, ranked customer accounts,"
+      "0): stadium crowd counts from video with YOLOv8, rule-based safety and crowd-flow agents, ops dashboard and AR/EN fan app."
     ],
     "prizes_cash": [],
     "prizes_other": [],
     "team_size": "1-5",
     "eligibility": "Open",
-    "description": "Turns calibration records into sales forecasts, ranked customer accounts, and follow-up drafts.",
+    "description": "Hackathon prototype (top 200 of ~1,500): stadium crowd counts from video with YOLOv8, rule-based safety and crowd-flow agents, ops dashboard and AR/EN fan app.",
     "tags": [
       "github",
       "open-source"
     ],
-    "scraped_at": "2026-12-12T00:22:11.249423",
-    "hash_id": "191af917169b"
+    "scraped_at": "2026-12-12T22:59:51.370637",
+    "hash_id": "465e072dda91"
   },
   {
-    "name": "arrnaya/AgentRIA",
-    "url": "https://github.com/arrnaya/AgentRIA",
+    "name": "HackOdisha-6-0/MONJED",
+    "url": "https://github.com/HackOdisha-6-0/MONJED",
     "source": "github",
     "start_date": null,
     "end_date": null,
@@ -132,23 +107,23 @@
     "location": "Online / Italia",
     "format": "Hackathon",
     "prizes_hardware": [
-      "arrnaya/AgentRIA RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence o"
+      "HackOdisha-6-0/MONJED AI-powered multi-hazard early warning and disaster resilience platform for flood and earthquake risk, accessible alerts,"
     ],
     "prizes_cash": [],
     "prizes_other": [],
     "team_size": "1-5",
     "eligibility": "Open",
-    "description": "RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence on The Graph, Hedera x402, and ENSv2. Built for ETHGlobal Online 2026.",
+    "description": "AI-powered multi-hazard early warning and disaster resilience platform for flood and earthquake risk, accessible alerts, community reports, volunteer support, and rescue coordination.",
     "tags": [
       "github",
       "open-source"
     ],
-    "scraped_at": "2026-12-12T00:22:11.249454",
-    "hash_id": "91fd1b64ab9f"
+    "scraped_at": "2026-12-12T22:59:51.370655",
+    "hash_id": "485f356e052c"
   },
   {
-    "name": "raunakpandey1/goingonce",
-    "url": "https://github.com/raunakpandey1/goingonce",
+    "name": "goolars/ready",
+    "url": "https://github.com/goolars/ready",
     "source": "github",
     "start_date": null,
     "end_date": null,
@@ -156,23 +131,23 @@
     "location": "Online / Italia",
     "format": "Hackathon",
     "prizes_hardware": [
-      "raunakpandey1/goingonce An agentic platform for automotive dealers to match cars with buyers, negotiate and close sales, and move fleet vehicles to where demand is strongest."
+      "goolars/ready (Hackathon: NY HACKS 2026) Identify your strongest work style. Ready assesses both your EE"
     ],
     "prizes_cash": [],
     "prizes_other": [],
     "team_size": "1-5",
     "eligibility": "Open",
-    "description": "An agentic platform for automotive dealers to match cars with buyers, negotiate and close sales, and move fleet vehicles to where demand is strongest.",
+    "description": "(Hackathon: NY HACKS 2026) Identify your strongest work style. Ready assesses both your EEG alpha waves and your results on quick cognitive tests.",
     "tags": [
       "github",
       "open-source"
     ],
-    "scraped_at": "2026-12-12T00:22:11.249468",
-    "hash_id": "776180b705ea"
+    "scraped_at": "2026-12-12T22:59:51.370669",
+    "hash_id": "2fdea90889d2"
   },
   {
-    "name": "PhylippusRex/noctis",
-    "url": "https://github.com/PhylippusRex/noctis",
+    "name": "ishan5608/Billbo",
+    "url": "https://github.com/ishan5608/Billbo",
     "source": "github",
     "start_date": null,
     "end_date": null,
@@ -180,23 +155,23 @@
     "location": "Online / Italia",
     "format": "Hackathon",
     "prizes_hardware": [
-      "PhylippusRex/noctis An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence."
+      "ishan5608/Billbo WhatsApp AI agents that prepare GST paperwork for micro businesses — Tech4Bharat (GAVS Hackathon 2026)"
     ],
     "prizes_cash": [],
     "prizes_other": [],
     "team_size": "1-5",
     "eligibility": "Open",
-    "description": "An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence. ",
+    "description": "WhatsApp AI agents that prepare GST paperwork for micro businesses — Tech4Bharat (GAVS Hackathon 2026)",
     "tags": [
       "github",
       "open-source"
     ],
-    "scraped_at": "2026-12-12T00:22:11.249501",
-    "hash_id": "e37c54888755"
+    "scraped_at": "2026-12-12T22:59:51.370685",
+    "hash_id": "0bc9d09ffb8e"
   },
   {
-    "name": "pgreyy/overhang",
-    "url": "https://github.com/pgreyy/overhang",
+    "name": "AbdulAlharbi/exec-advisor",
+    "url": "https://github.com/AbdulAlharbi/exec-advisor",
     "source": "github",
     "start_date": null,
     "end_date": null,
@@ -204,45 +179,91 @@
     "location": "Online / Italia",
     "format": "Hackathon",
     "prizes_hardware": [
-      "pgreyy/overhang Flags Solana tokens whose perp open interest dwarfs the spot money needed to move price 2%, with devnet memo stamps and a public scorecard. Data fr"
-    ],
-    "prizes_cash": [
-      "pgreyy/overhang Flags Solana tokens whose perp open interest dwarfs the spot money needed to move price 2%, with devnet memo stamps and a public scorecard. Data from CoinGecko."
-    ],
-    "prizes_other": [],
-    "team_size": "1-5",
-    "eligibility": "Open",
-    "description": "Flags Solana tokens whose perp open interest dwarfs the spot money needed to move price 2%, with devnet memo stamps and a public scorecard. Data from CoinGecko.",
-    "tags": [
-      "github",
-      "open-source"
-    ],
-    "scraped_at": "2026-12-12T00:22:11.249519",
-    "hash_id": "3262e85d4b03"
-  },
-  {
-    "name": "HillaryIkhais/RIFT",
-    "url": "https://github.com/HillaryIkhais/RIFT",
-    "source": "github",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "location": "Online / Italia",
-    "format": "Hackathon",
-    "prizes_hardware": [
-      "HillaryIkhais/RIFT RIFT-QNX — QNX 8.0 resource-manager incident replay & assurance: capture, freeze, rep"
+      "AbdulAlharbi/exec-advisor Multi-agent AI executive advisor: grounded findings, adversarial review, computed"
     ],
     "prizes_cash": [],
     "prizes_other": [],
     "team_size": "1-5",
     "eligibility": "Open",
-    "description": "RIFT-QNX — QNX 8.0 resource-manager incident replay & assurance: capture, freeze, replay and verify fixes against the original failure.",
+    "description": "Multi-agent AI executive advisor: grounded findings, adversarial review, computed change detection.",
     "tags": [
       "github",
       "open-source"
     ],
-    "scraped_at": "2026-12-12T00:22:11.249535",
-    "hash_id": "c42f3253e962"
+    "scraped_at": "2026-12-12T22:59:51.370700",
+    "hash_id": "a1310fadb2e8"
+  },
+  {
+    "name": "MogaVlad/AgentArchitect",
+    "url": "https://github.com/MogaVlad/AgentArchitect",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "MogaVlad/AgentArchitect Our PoliHack v.19 entry for \"apps that encourage AI adoption\": structured AI agents that r"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Our PoliHack v.19 entry for \"apps that encourage AI adoption\": structured AI agents that review floor plans against Romanian P118 fire-safety rules, from DXF to findings on the plan. By The Bity Ministry of Vibes & Prayers.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-12T22:59:51.371057",
+    "hash_id": "f7eccc5b9efc"
+  },
+  {
+    "name": "harshitjain25/settle-atlanta",
+    "url": "https://github.com/harshitjain25/settle-atlanta",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "harshitjain25/settle-atlanta Settle Atlanta: tells newcomers which city, county and school district t"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Settle Atlanta: tells newcomers which city, county and school district their \"Atlanta\" address is really in, then builds a dated, sourced first-30-days plan. Built with Claude and Tavily (research, search, extract).",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-12T22:59:51.371076",
+    "hash_id": "1313d2aa3630"
+  },
+  {
+    "name": "kadian-arch/checkam",
+    "url": "https://github.com/kadian-arch/checkam",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "kadian-arch/checkam Free scam checker for Cameroon in English and French. Checks suspicious messages agains"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Free scam checker for Cameroon in English and French. Checks suspicious messages against real scam reports. Multi-agent, open source.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-12T22:59:51.371090",
+    "hash_id": "f00d1a8026ae"
   },
   {
     "name": "atomicbyte2-ai/solana-survival-report",
@@ -265,12 +286,12 @@
       "github",
       "open-source"
     ],
-    "scraped_at": "2026-12-12T00:22:11.249548",
-    "hash_id": "aa0987531eb9"
+    "scraped_at": "2026-12-12T22:59:51.371176",
+    "hash_id": "ac1db5b96c3d"
   },
   {
-    "name": "David-Dra/localhack-kit",
-    "url": "https://github.com/David-Dra/localhack-kit",
+    "name": "arrnaya/AgentRIA",
+    "url": "https://github.com/arrnaya/AgentRIA",
     "source": "github",
     "start_date": null,
     "end_date": null,
@@ -278,19 +299,92 @@
     "location": "Online / Italia",
     "format": "Hackathon",
     "prizes_hardware": [
-      "David-Dra/localhack-kit Homebase: a private inbox agent that runs on your AMD Ryzen AI laptop. Built on localhack-kit, a starter kit for local AI apps with Lemonade.",
-      "Homebase: a private inbox agent that runs on your AMD Ryzen AI laptop. Built on localhack-kit, a starter kit for local AI apps with Lemonade."
+      "arrnaya/AgentRIA RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence o"
     ],
     "prizes_cash": [],
     "prizes_other": [],
     "team_size": "1-5",
     "eligibility": "Open",
-    "description": "Homebase: a private inbox agent that runs on your AMD Ryzen AI laptop. Built on localhack-kit, a starter kit for local AI apps with Lemonade.",
+    "description": "RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence on The Graph, Hedera x402, and ENSv2. Built for ETHGlobal Online 2026.",
     "tags": [
       "github",
       "open-source"
     ],
-    "scraped_at": "2026-12-12T00:22:11.249562",
-    "hash_id": "673bd209d6cf"
+    "scraped_at": "2026-12-12T22:59:51.371206",
+    "hash_id": "708067ef9604"
+  },
+  {
+    "name": "xkreyss-arch/hour-zero-solana",
+    "url": "https://github.com/xkreyss-arch/hour-zero-solana",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "xkreyss-arch/hour-zero-solana Hour Zero: 65 hours later, only 4 of 489 Solana pools still clear the alive ba"
+    ],
+    "prizes_cash": [
+      "ro-solana Hour Zero: 65 hours later, only 4 of 489 Solana pools still clear the alive bar (reserve ≥$1,000, 24h volume ≥$10, ≥2 trades). Six snapshots pooled Δ1h +4.91pp as of 13 Dec (one refresh +20."
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Hour Zero: 65 hours later, only 4 of 489 Solana pools still clear the alive bar (reserve ≥$1,000, 24h volume ≥$10, ≥2 trades). Six snapshots pooled Δ1h +4.91pp as of 13 Dec (one refresh +20.45pp — birth-slice noise); flat first hour is pump.fun-only. CoinGecko data, Long Tail Hackathon Analytics track.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-12T22:59:51.371243",
+    "hash_id": "969cb2d92290"
+  },
+  {
+    "name": "richardcanina-ux/wifi-block-checker",
+    "url": "https://github.com/richardcanina-ux/wifi-block-checker",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "richardcanina-ux/wifi-block-checker Find which websites a network's content filter blocks, and generate"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Find which websites a network's content filter blocks, and generate a whitelist report for IT. Built for SharkByte 2026 at Miami Dade College.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-12T22:59:51.371256",
+    "hash_id": "9451d9cff4a4"
+  },
+  {
+    "name": "PhylippusRex/noctis",
+    "url": "https://github.com/PhylippusRex/noctis",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "PhylippusRex/noctis An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence. ",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-12T22:59:51.371268",
+    "hash_id": "649fa9a4c5e9"
   }
 ]
