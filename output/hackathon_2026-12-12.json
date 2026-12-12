@@ -1,0 +1,296 @@
+[
+  {
+    "name": "ahmedalsharqwi2-gif/draftdna",
+    "url": "https://github.com/ahmedalsharqwi2-gif/draftdna",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ahmedalsharqwi2-gif/draftdna DraftDNA: evidence-driven LoL macro scouting, opponent analysis and Fearless dra"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "DraftDNA: evidence-driven LoL macro scouting, opponent analysis and Fearless draft management workspace. Cloud9 x JetBrains Sky's The Limit Hackathon 2026 entry. All data synthetic.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-12T00:22:11.249270",
+    "hash_id": "1a616201cd8d"
+  },
+  {
+    "name": "Lucumax/nudge-alexa-voice-shopping-assistant",
+    "url": "https://github.com/Lucumax/nudge-alexa-voice-shopping-assistant",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "sistant Nudge: a simulated Alexa+ voice shopping assistant (MCP, Python) that asks before it buys, earns autonomy one approval at a time, and leaves signed, verifiable receipts. MIT."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Nudge: a simulated Alexa+ voice shopping assistant (MCP, Python) that asks before it buys, earns autonomy one approval at a time, and leaves signed, verifiable receipts. MIT.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-12T00:22:11.249334",
+    "hash_id": "0c02b0741983"
+  },
+  {
+    "name": "Lucumax/countersign",
+    "url": "https://github.com/Lucumax/countersign",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Lucumax/countersign An AI purchasing agent on Meta's Muse Spark prepares payments; a person releases them. Sandbox money, chained receipts, MIT."
+    ],
+    "prizes_cash": [
+      "sign An AI purchasing agent on Meta's Muse Spark prepares payments; a person releases them. Sandbox money, chained receipts, MIT."
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "An AI purchasing agent on Meta's Muse Spark prepares payments; a person releases them. Sandbox money, chained receipts, MIT.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-12T00:22:11.249351",
+    "hash_id": "b901d3fd6f42"
+  },
+  {
+    "name": "DarshanScripts/reel-lab",
+    "url": "https://github.com/DarshanScripts/reel-lab",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "DarshanScripts/reel-lab Turns a question into a one-minute animated video with narration, sources, an",
+      "DarshanScripts/reel-lab Turns a question into a one-minute animated video with narration, sources, and editable scenes."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Turns a question into a one-minute animated video with narration, sources, and editable scenes.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-12T00:22:11.249409",
+    "hash_id": "edaf681235d3"
+  },
+  {
+    "name": "DarshanScripts/pecal-pulse",
+    "url": "https://github.com/DarshanScripts/pecal-pulse",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "DarshanScripts/pecal-pulse Turns calibration records into sales forecasts, ranked customer accounts,"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Turns calibration records into sales forecasts, ranked customer accounts, and follow-up drafts.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-12T00:22:11.249423",
+    "hash_id": "191af917169b"
+  },
+  {
+    "name": "arrnaya/AgentRIA",
+    "url": "https://github.com/arrnaya/AgentRIA",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "arrnaya/AgentRIA RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence o"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence on The Graph, Hedera x402, and ENSv2. Built for ETHGlobal Online 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-12T00:22:11.249454",
+    "hash_id": "91fd1b64ab9f"
+  },
+  {
+    "name": "raunakpandey1/goingonce",
+    "url": "https://github.com/raunakpandey1/goingonce",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "raunakpandey1/goingonce An agentic platform for automotive dealers to match cars with buyers, negotiate and close sales, and move fleet vehicles to where demand is strongest."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "An agentic platform for automotive dealers to match cars with buyers, negotiate and close sales, and move fleet vehicles to where demand is strongest.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-12T00:22:11.249468",
+    "hash_id": "776180b705ea"
+  },
+  {
+    "name": "PhylippusRex/noctis",
+    "url": "https://github.com/PhylippusRex/noctis",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "PhylippusRex/noctis An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence. ",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-12T00:22:11.249501",
+    "hash_id": "e37c54888755"
+  },
+  {
+    "name": "pgreyy/overhang",
+    "url": "https://github.com/pgreyy/overhang",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "pgreyy/overhang Flags Solana tokens whose perp open interest dwarfs the spot money needed to move price 2%, with devnet memo stamps and a public scorecard. Data fr"
+    ],
+    "prizes_cash": [
+      "pgreyy/overhang Flags Solana tokens whose perp open interest dwarfs the spot money needed to move price 2%, with devnet memo stamps and a public scorecard. Data from CoinGecko."
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Flags Solana tokens whose perp open interest dwarfs the spot money needed to move price 2%, with devnet memo stamps and a public scorecard. Data from CoinGecko.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-12T00:22:11.249519",
+    "hash_id": "3262e85d4b03"
+  },
+  {
+    "name": "HillaryIkhais/RIFT",
+    "url": "https://github.com/HillaryIkhais/RIFT",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "HillaryIkhais/RIFT RIFT-QNX — QNX 8.0 resource-manager incident replay & assurance: capture, freeze, rep"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "RIFT-QNX — QNX 8.0 resource-manager incident replay & assurance: capture, freeze, replay and verify fixes against the original failure.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-12T00:22:11.249535",
+    "hash_id": "c42f3253e962"
+  },
+  {
+    "name": "atomicbyte2-ai/solana-survival-report",
+    "url": "https://github.com/atomicbyte2-ai/solana-survival-report",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "new Solana tokens live? Hourly open-data survival report built on CoinGecko onchain data + Solana RPC."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "How long do new Solana tokens live? Hourly open-data survival report built on CoinGecko onchain data + Solana RPC.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-12T00:22:11.249548",
+    "hash_id": "aa0987531eb9"
+  },
+  {
+    "name": "David-Dra/localhack-kit",
+    "url": "https://github.com/David-Dra/localhack-kit",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "David-Dra/localhack-kit Homebase: a private inbox agent that runs on your AMD Ryzen AI laptop. Built on localhack-kit, a starter kit for local AI apps with Lemonade.",
+      "Homebase: a private inbox agent that runs on your AMD Ryzen AI laptop. Built on localhack-kit, a starter kit for local AI apps with Lemonade."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Homebase: a private inbox agent that runs on your AMD Ryzen AI laptop. Built on localhack-kit, a starter kit for local AI apps with Lemonade.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-12T00:22:11.249562",
+    "hash_id": "673bd209d6cf"
+  }
+]
