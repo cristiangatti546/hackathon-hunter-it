@@ -1,0 +1,320 @@
+[
+  {
+    "name": "kadian-arch/checkam",
+    "url": "https://github.com/kadian-arch/checkam",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "kadian-arch/checkam Free scam checker for Cameroon in English and French. Checks suspicious messages agains"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Free scam checker for Cameroon in English and French. Checks suspicious messages against real scam reports. Multi-agent, open source.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-13T22:44:46.454569",
+    "hash_id": "0c4c1b82351b"
+  },
+  {
+    "name": "Nazevoip/liquidity-mirage",
+    "url": "https://github.com/Nazevoip/liquidity-mirage",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "How much of the liquidity Solana pools report is really there? Daily onchain check with CoinGecko market prices."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "How much of the liquidity Solana pools report is really there? Daily onchain check with CoinGecko market prices.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-13T22:44:46.454629",
+    "hash_id": "063b32496360"
+  },
+  {
+    "name": "preettaneja/sakshi",
+    "url": "https://github.com/preettaneja/sakshi",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "preettaneja/sakshi A public proof ledger for public assets: offline-first, device-signed, hash-chained inspection records anyone can verify."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A public proof ledger for public assets: offline-first, device-signed, hash-chained inspection records anyone can verify.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-13T22:44:46.454671",
+    "hash_id": "182398b59b9f"
+  },
+  {
+    "name": "atomicbyte2-ai/solana-survival-report",
+    "url": "https://github.com/atomicbyte2-ai/solana-survival-report",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "new Solana tokens live? Hourly open-data survival report built on CoinGecko onchain data + Solana RPC."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "How long do new Solana tokens live? Hourly open-data survival report built on CoinGecko onchain data + Solana RPC.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-13T22:44:46.454687",
+    "hash_id": "6857059c9807"
+  },
+  {
+    "name": "arrnaya/AgentRIA",
+    "url": "https://github.com/arrnaya/AgentRIA",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "arrnaya/AgentRIA RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence o"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence on The Graph, Hedera x402, and ENSv2. Built for ETHGlobal Online 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-13T22:44:46.454723",
+    "hash_id": "31ba7f9b6a69"
+  },
+  {
+    "name": "mangeshraut712/UIDAI-Data-Hackathon-2026",
+    "url": "https://github.com/mangeshraut712/UIDAI-Data-Hackathon-2026",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "mangeshraut712/UIDAI-Data-Hackathon-2026 UIDAI Aadhaar dataset analysis for Hackathon 2026."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "UIDAI Aadhaar dataset analysis for Hackathon 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-13T22:44:46.454735",
+    "hash_id": "b1befc6c58d1"
+  },
+  {
+    "name": "ishan5608/Billbo",
+    "url": "https://github.com/ishan5608/Billbo",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ishan5608/Billbo WhatsApp AI agents that prepare GST paperwork for micro businesses — Tech4Bharat (GAVS Hackathon 2026)"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "WhatsApp AI agents that prepare GST paperwork for micro businesses — Tech4Bharat (GAVS Hackathon 2026)",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-13T22:44:46.454753",
+    "hash_id": "a67640cd27a6"
+  },
+  {
+    "name": "mnaomii/casper",
+    "url": "https://github.com/mnaomii/casper",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "nd door crossings, then flag entry without badge, tailgating and denied badges. No cameras, no microphones. Built at PoliHack v20 (cybersecurity track) by Team Kalimera.",
+      "Casper knows who is in a room from Wi-Fi alone and checks it against the badge reader. Two ESP32 boards read Wi-Fi CSI to spot presence, zones, people count and door crossings, then flag entry withou"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Casper knows who is in a room from Wi-Fi alone and checks it against the badge reader. Two ESP32 boards read Wi-Fi CSI to spot presence, zones, people count and door crossings, then flag entry without badge, tailgating and denied badges. No cameras, no microphones. Built at PoliHack v20 (cybersecurity track) by Team Kalimera.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-13T22:44:46.454798",
+    "hash_id": "f0fb785a6b95"
+  },
+  {
+    "name": "PhylippusRex/noctis",
+    "url": "https://github.com/PhylippusRex/noctis",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "PhylippusRex/noctis An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence. ",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-13T22:44:46.454848",
+    "hash_id": "698a0f985d8f"
+  },
+  {
+    "name": "xkreyss-arch/hour-zero-solana",
+    "url": "https://github.com/xkreyss-arch/hour-zero-solana",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "xkreyss-arch/hour-zero-solana Hour Zero: 65 hours later, only 4 of 489 Solana pools still clear the alive ba"
+    ],
+    "prizes_cash": [
+      "ro-solana Hour Zero: 65 hours later, only 4 of 489 Solana pools still clear the alive bar (reserve ≥$1,000, 24h volume ≥$10, ≥2 trades). Six snapshots pooled Δ1h +4.91pp as of 13 Dec (one refresh +20."
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Hour Zero: 65 hours later, only 4 of 489 Solana pools still clear the alive bar (reserve ≥$1,000, 24h volume ≥$10, ≥2 trades). Six snapshots pooled Δ1h +4.91pp as of 13 Dec (one refresh +20.45pp — birth-slice noise); flat first hour is pump.fun-only. CoinGecko data, Long Tail Hackathon Analytics track.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-13T22:44:46.454876",
+    "hash_id": "6d61cb333a08"
+  },
+  {
+    "name": "axxess-triaxis/Omnidamus",
+    "url": "https://github.com/axxess-triaxis/Omnidamus",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "axxess-triaxis/Omnidamus Omnichannel conversational relay agent - AWS CDS Agentic AI Partner Hackathon"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Omnichannel conversational relay agent - AWS CDS Agentic AI Partner Hackathon",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-13T22:44:46.454888",
+    "hash_id": "e43ab244dcc2"
+  },
+  {
+    "name": "DimGiagias/neurips26-efla-2512.12602-repro",
+    "url": "https://github.com/DimGiagias/neurips26-efla-2512.12602-repro",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "2.12602-repro Does EFLA really beat DeltaNet on distorted digits? A seed-controlled reproduction of arXiv 2512.12602, Figure 1 (verdict: falsified). NeurIPS 2026 × ML Intern Repro Hackathon."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Does EFLA really beat DeltaNet on distorted digits? A seed-controlled reproduction of arXiv 2512.12602, Figure 1 (verdict: falsified). NeurIPS 2026 × ML Intern Repro Hackathon.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-13T22:44:46.454915",
+    "hash_id": "9ca1b1c6bbc6"
+  },
+  {
+    "name": "ianalloway/solvent-agent",
+    "url": "https://github.com/ianalloway/solvent-agent",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Quotes jobs, applies spending limits, and declines unprofitable work. Optional Stripe test mode and NVIDIA Nemotron.",
+      "ianalloway/solvent-agent Offline-first Python AI agent that simulates a research business with no real money. Quotes jobs, applies spending limits, and declines unprofitable wo"
+    ],
+    "prizes_cash": [
+      "alloway/solvent-agent Offline-first Python AI agent that simulates a research business with no real money. Quotes jobs, applies spending limits, and declines unprofitable work. Optional Stripe test mo"
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Offline-first Python AI agent that simulates a research business with no real money. Quotes jobs, applies spending limits, and declines unprofitable work. Optional Stripe test mode and NVIDIA Nemotron.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-13T22:44:46.454933",
+    "hash_id": "dbe13da913fc"
+  }
+]
