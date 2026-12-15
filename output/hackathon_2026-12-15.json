@@ -1,0 +1,270 @@
+[
+  {
+    "name": "MaksimGalatin/longtail-trust-index",
+    "url": "https://github.com/MaksimGalatin/longtail-trust-index",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ex of the newest Solana tokens: authorities, liquidity, clone pressure. Data by CoinGecko + Solana RPC, Ed25519 + ML-DSA-87."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Signed, reproducible trust index of the newest Solana tokens: authorities, liquidity, clone pressure. Data by CoinGecko + Solana RPC, Ed25519 + ML-DSA-87.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-15T03:26:22.508972",
+    "hash_id": "782fd3595ee7"
+  },
+  {
+    "name": "cynkai/GuardianAI",
+    "url": "https://github.com/cynkai/GuardianAI",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "cynkai/GuardianAI LLM red-teaming scanner — OWASP LLM Top 10 adversarial prompts with LLM-as-a-Judge verdicts"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "LLM red-teaming scanner — OWASP LLM Top 10 adversarial prompts with LLM-as-a-Judge verdicts, CVSS scoring & auto-hardening.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-15T03:26:22.509030",
+    "hash_id": "047a0918bb30"
+  },
+  {
+    "name": "Nazevoip/liquidity-mirage",
+    "url": "https://github.com/Nazevoip/liquidity-mirage",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "How much of the liquidity Solana pools report is really there? Daily onchain check with CoinGecko market prices."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "How much of the liquidity Solana pools report is really there? Daily onchain check with CoinGecko market prices.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-15T03:26:22.509084",
+    "hash_id": "5f23b90b0f62"
+  },
+  {
+    "name": "xkreyss-arch/hour-zero-solana",
+    "url": "https://github.com/xkreyss-arch/hour-zero-solana",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "xkreyss-arch/hour-zero-solana Hour Zero: 65 hours later, only 4 of 489 Solana pools still clear the alive ba"
+    ],
+    "prizes_cash": [
+      "ro-solana Hour Zero: 65 hours later, only 4 of 489 Solana pools still clear the alive bar (reserve ≥$1,000, 24h volume ≥$10, ≥2 trades). Six snapshots pooled Δ1h +4.91pp as of 13 Dec (one refresh +20."
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Hour Zero: 65 hours later, only 4 of 489 Solana pools still clear the alive bar (reserve ≥$1,000, 24h volume ≥$10, ≥2 trades). Six snapshots pooled Δ1h +4.91pp as of 13 Dec (one refresh +20.45pp — birth-slice noise); flat first hour is pump.fun-only. CoinGecko data, Long Tail Hackathon Analytics track.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-15T03:26:22.509111",
+    "hash_id": "2817b1b0031e"
+  },
+  {
+    "name": "stephane-boulanger/medical-insurance-analysis",
+    "url": "https://github.com/stephane-boulanger/medical-insurance-analysis",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "stephane-boulanger/medical-insurance-analysis Exploratory analysis of US medical insurance charges with a Python pipeline and a Streamlit dashboard (bootcamp hackathon, Oct 2025)"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Exploratory analysis of US medical insurance charges with a Python pipeline and a Streamlit dashboard (bootcamp hackathon, Oct 2025)",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-15T03:26:22.509128",
+    "hash_id": "629e21a33060"
+  },
+  {
+    "name": "sorejuela/lucra",
+    "url": "https://github.com/sorejuela/lucra",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "sorejuela/lucra Lucra — Auditoría de Margen Neto Real serverless en AWS (S3, Step Functions, Lambda, DynamoDB, Amazon Bedrock Nova Lite, CloudFront)",
+      "sorejuela/lucra Lucra — Auditoría de Margen Neto Real serverless en AWS (S3, Step Functions, Lambda, DynamoDB, Amazon Bedrock Nova Lite, C"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Lucra — Auditoría de Margen Neto Real serverless en AWS (S3, Step Functions, Lambda, DynamoDB, Amazon Bedrock Nova Lite, CloudFront)",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-15T03:26:22.509145",
+    "hash_id": "d0f039662b26"
+  },
+  {
+    "name": "TomLeon-Code/twinfloor",
+    "url": "https://github.com/TomLeon-Code/twinfloor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "TomLeon-Code/twinfloor 3D warehouse digital twin where a Claude agent runs the robot fleet; beat a simple dispatch rule in 4 of 5 scenarios. Built with Ahmed Khamis.",
+      "TomLeon-Code/twinfloor 3D warehouse digital twin where a Claude agent runs the robot fleet; beat a simple dispatch rule in 4 of"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "3D warehouse digital twin where a Claude agent runs the robot fleet; beat a simple dispatch rule in 4 of 5 scenarios. Built with Ahmed Khamis.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-15T03:26:22.509160",
+    "hash_id": "44c5cc760dd4"
+  },
+  {
+    "name": "MaksimGalatin/blinkshield",
+    "url": "https://github.com/MaksimGalatin/blinkshield",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "tin/blinkshield Pre-sign firewall for Solana Blinks & Actions with CoinGecko truth checks, Mainnet RPC simulation, prompt-injection sanitization, and Ed25519 + ML-DSA-87 receipts (Consumer Apps track)"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Pre-sign firewall for Solana Blinks & Actions with CoinGecko truth checks, Mainnet RPC simulation, prompt-injection sanitization, and Ed25519 + ML-DSA-87 receipts (Consumer Apps track).",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-15T03:26:22.509188",
+    "hash_id": "5c21829829e0"
+  },
+  {
+    "name": "MaksimGalatin/poisoned-data-firewall",
+    "url": "https://github.com/MaksimGalatin/poisoned-data-firewall",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ks instructions hidden in long-tail Solana token metadata, verifies claims with CoinGecko + Solana RPC, post-quantum signed verdicts"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Firewall for AI trading agents: blocks instructions hidden in long-tail Solana token metadata, verifies claims with CoinGecko + Solana RPC, post-quantum signed verdicts",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-15T03:26:22.509213",
+    "hash_id": "d6204117876b"
+  },
+  {
+    "name": "nemoyuzx-byte/contest-ddl",
+    "url": "https://github.com/nemoyuzx-byte/contest-ddl",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "oyuzx-byte/contest-ddl Daily-updated engineering competition, hackathon and summer-camp deadline radar with JSON/ICS and GitHub Pages  每日更新的工程竞赛、黑客松和暑期营截止日期雷达，支持JSON/ICS和GitHub Pages"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Daily-updated engineering competition, hackathon and summer-camp deadline radar with JSON/ICS and GitHub Pages  每日更新的工程竞赛、黑客松和暑期营截止日期雷达，支持JSON/ICS和GitHub Pages",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-15T03:26:22.509234",
+    "hash_id": "58acb66a7dc4"
+  },
+  {
+    "name": "AbdulAlharbi/exec-advisor",
+    "url": "https://github.com/AbdulAlharbi/exec-advisor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AbdulAlharbi/exec-advisor Multi-agent AI executive advisor: grounded findings, adversarial review, computed"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent AI executive advisor: grounded findings, adversarial review, computed change detection.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-15T03:26:22.509263",
+    "hash_id": "0087c4097627"
+  }
+]
