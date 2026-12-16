@@ -1,7 +1,7 @@
 [
   {
-    "name": "PugarHuda/portaldot-dev-kit",
-    "url": "https://github.com/PugarHuda/portaldot-dev-kit",
+    "name": "KILLERxPC/ThermoSentinel",
+    "url": "https://github.com/KILLERxPC/ThermoSentinel",
     "source": "github",
     "start_date": null,
     "end_date": null,
@@ -9,19 +9,236 @@
     "location": "Online / Italia",
     "format": "Hackathon",
     "prizes_hardware": [
-      "PugarHuda/portaldot-dev-kit pdk — Portaldot Dev Kit. FailLens turns cryptic Portaldot transaction failu"
+      "KILLERxPC/ThermoSentinel Sovereign Heat Early Warning & Occupational Resilience Platform"
     ],
     "prizes_cash": [],
     "prizes_other": [],
     "team_size": "1-5",
     "eligibility": "Open",
-    "description": "pdk — Portaldot Dev Kit. FailLens turns cryptic Portaldot transaction failures into clear, actionable diagnoses. Builder Tools, Portaldot Mini Hackathon S1.",
+    "description": "Sovereign Heat Early Warning & Occupational Resilience Platform",
     "tags": [
       "github",
       "open-source"
     ],
-    "scraped_at": "2026-12-16T02:53:04.811160",
-    "hash_id": "bae96c4acccc"
+    "scraped_at": "2026-12-16T17:52:33.656953",
+    "hash_id": "9a0d5d9e1bf5"
+  },
+  {
+    "name": "mangeshraut712/UIDAI-Data-Hackathon-2026",
+    "url": "https://github.com/mangeshraut712/UIDAI-Data-Hackathon-2026",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "mangeshraut712/UIDAI-Data-Hackathon-2026 UIDAI Aadhaar dataset analysis for Hackathon 2026."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "UIDAI Aadhaar dataset analysis for Hackathon 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-16T17:52:33.657010",
+    "hash_id": "9253ce5945cf"
+  },
+  {
+    "name": "russel-gandhi/SATYASUTRA",
+    "url": "https://github.com/russel-gandhi/SATYASUTRA",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "rns elders during scam calls, and privately guides women facing image-based abuse. Web app and Telegram bot.",
+      "digital truth, in your hands. Checks claims, photos, notices and voice notes against live sources, warns elders during scam calls, and privately guides women facing image-based abuse. Web app and Tele"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "SATYASUTRA: India's digital truth, in your hands. Checks claims, photos, notices and voice notes against live sources, warns elders during scam calls, and privately guides women facing image-based abuse. Web app and Telegram bot.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-16T17:52:33.657042",
+    "hash_id": "1b51775c5c0e"
+  },
+  {
+    "name": "Rahulkalakoti45/clearledger",
+    "url": "https://github.com/Rahulkalakoti45/clearledger",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Rahulkalakoti45/clearledger AP exception agent that learns from every decision your team makes, built on Hindsight memo"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "AP exception agent that learns from every decision your team makes, built on Hindsight memory. 65% automation, 0 wrong approvals over a 90-day replay.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-16T17:52:33.657070",
+    "hash_id": "ae0dc95aff9c"
+  },
+  {
+    "name": "AbdulAlharbi/exec-advisor",
+    "url": "https://github.com/AbdulAlharbi/exec-advisor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AbdulAlharbi/exec-advisor Multi-agent AI executive advisor: grounded findings, adversarial review, computed"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent AI executive advisor: grounded findings, adversarial review, computed change detection.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-16T17:52:33.657094",
+    "hash_id": "3597bf94aba4"
+  },
+  {
+    "name": "snowjug/Tailgate",
+    "url": "https://github.com/snowjug/Tailgate",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "snowjug/Tailgate Fail in simulation. Win in reality. A self-learning multi-agent platform where an adaptive adversary stress-tests business decisions and Hindsigh"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Fail in simulation. Win in reality. A self-learning multi-agent platform where an adaptive adversary stress-tests business decisions and Hindsight remembers every verified failure.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-16T17:52:33.657122",
+    "hash_id": "36414e622e13"
+  },
+  {
+    "name": "arrnaya/AgentRIA",
+    "url": "https://github.com/arrnaya/AgentRIA",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "arrnaya/AgentRIA RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence o"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence on The Graph, Hedera x402, and ENSv2. Built for ETHGlobal Online 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-16T17:52:33.657167",
+    "hash_id": "0a418606f885"
+  },
+  {
+    "name": "Prashant-thakur77/AccessCast",
+    "url": "https://github.com/Prashant-thakur77/AccessCast",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "with sounds, easy-read, and Hindi, Italian, Spanish, French and Portuguese versions. Gemma 4 31B on AMD Token Factory writes, code checks every line, a person approves."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "One video, made for every viewer: audio description (with extended description), captions with sounds, easy-read, and Hindi, Italian, Spanish, French and Portuguese versions. Gemma 4 31B on AMD Token Factory writes, code checks every line, a person approves.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-16T17:52:33.657213",
+    "hash_id": "8d5766be1f4c"
+  },
+  {
+    "name": "yehorm14/fire-sight",
+    "url": "https://github.com/yehorm14/fire-sight",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "yehorm14/fire-sight Glasgow fire-risk map: ward risk scores and dwelling-fire forecasts. FastAPI, React, Leaflet, pandas."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Glasgow fire-risk map: ward risk scores and dwelling-fire forecasts. FastAPI, React, Leaflet, pandas.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-16T17:52:33.657234",
+    "hash_id": "bc2c2386dfd6"
+  },
+  {
+    "name": "PhylippusRex/noctis",
+    "url": "https://github.com/PhylippusRex/noctis",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "PhylippusRex/noctis An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence. ",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-16T17:52:33.657255",
+    "hash_id": "69d28a298581"
   },
   {
     "name": "xkreyss-arch/hour-zero-solana",
@@ -46,12 +263,12 @@
       "github",
       "open-source"
     ],
-    "scraped_at": "2026-12-16T02:53:04.811234",
-    "hash_id": "aff71f2df4ef"
+    "scraped_at": "2026-12-16T17:52:33.657295",
+    "hash_id": "fd07e283fb1f"
   },
   {
-    "name": "arrnaya/AgentRIA",
-    "url": "https://github.com/arrnaya/AgentRIA",
+    "name": "akshat333-debug/AushadhiNet",
+    "url": "https://github.com/akshat333-debug/AushadhiNet",
     "source": "github",
     "start_date": null,
     "end_date": null,
@@ -59,23 +276,23 @@
     "location": "Online / Italia",
     "format": "Hackathon",
     "prizes_hardware": [
-      "arrnaya/AgentRIA RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence o"
+      "akshat333-debug/AushadhiNet Medicines, beds and staff for India's primary health centres, reported on WhatsApp in 7 languages: stock-out forecasts on real HMIS data, OR-T"
     ],
     "prizes_cash": [],
     "prizes_other": [],
     "team_size": "1-5",
     "eligibility": "Open",
-    "description": "RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence on The Graph, Hedera x402, and ENSv2. Built for ETHGlobal Online 2026.",
+    "description": "Medicines, beds and staff for India's primary health centres, reported on WhatsApp in 7 languages: stock-out forecasts on real HMIS data, OR-Tools transfers, referrals and deputations, officer-approved. Google Cloud (Gemini, Chirp 2, Vertex AI). Code for Communities Track 3 finalist.",
     "tags": [
       "github",
       "open-source"
     ],
-    "scraped_at": "2026-12-16T02:53:04.811250",
-    "hash_id": "d30f37367d24"
+    "scraped_at": "2026-12-16T17:52:33.657349",
+    "hash_id": "f8577a756aa9"
   },
   {
-    "name": "PhylippusRex/noctis",
-    "url": "https://github.com/PhylippusRex/noctis",
+    "name": "yehorm14/Avenir",
+    "url": "https://github.com/yehorm14/Avenir",
     "source": "github",
     "start_date": null,
     "end_date": null,
@@ -83,258 +300,18 @@
     "location": "Online / Italia",
     "format": "Hackathon",
     "prizes_hardware": [
-      "PhylippusRex/noctis An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence."
+      "yehorm14/Avenir Career decision tool for UK school leavers using real ONS pay, employment and automation data. GUTS 2"
     ],
     "prizes_cash": [],
     "prizes_other": [],
     "team_size": "1-5",
     "eligibility": "Open",
-    "description": "An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence. ",
+    "description": "Career decision tool for UK school leavers using real ONS pay, employment and automation data. GUTS 2026. FastAPI, React, TypeScript.",
     "tags": [
       "github",
       "open-source"
     ],
-    "scraped_at": "2026-12-16T02:53:04.811272",
-    "hash_id": "5a236fb03454"
-  },
-  {
-    "name": "nemoyuzx-byte/contest-ddl",
-    "url": "https://github.com/nemoyuzx-byte/contest-ddl",
-    "source": "github",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "location": "Online / Italia",
-    "format": "Hackathon",
-    "prizes_hardware": [
-      "oyuzx-byte/contest-ddl Daily-updated engineering competition, hackathon and summer-camp deadline radar with JSON/ICS and GitHub Pages  每日更新的工程竞赛、黑客松和暑期营截止日期雷达，支持JSON/ICS和GitHub Pages"
-    ],
-    "prizes_cash": [],
-    "prizes_other": [],
-    "team_size": "1-5",
-    "eligibility": "Open",
-    "description": "Daily-updated engineering competition, hackathon and summer-camp deadline radar with JSON/ICS and GitHub Pages  每日更新的工程竞赛、黑客松和暑期营截止日期雷达，支持JSON/ICS和GitHub Pages",
-    "tags": [
-      "github",
-      "open-source"
-    ],
-    "scraped_at": "2026-12-16T02:53:04.811303",
-    "hash_id": "9d04bc43a400"
-  },
-  {
-    "name": "GPOLNFT/fearlessedge",
-    "url": "https://github.com/GPOLNFT/fearlessedge",
-    "source": "github",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "location": "Online / Italia",
-    "format": "Hackathon",
-    "prizes_hardware": [
-      "GPOLNFT/fearlessedge Pro LoL Fearless Draft war room & deterministic macro scouting engine powered by GRID tel"
-    ],
-    "prizes_cash": [],
-    "prizes_other": [],
-    "team_size": "1-5",
-    "eligibility": "Open",
-    "description": "Pro LoL Fearless Draft war room & deterministic macro scouting engine powered by GRID telemetry (Cloud9 x JetBrains Hackathon)",
-    "tags": [
-      "github",
-      "open-source"
-    ],
-    "scraped_at": "2026-12-16T02:53:04.811315",
-    "hash_id": "350355342f65"
-  },
-  {
-    "name": "MaksimGalatin/blinkshield",
-    "url": "https://github.com/MaksimGalatin/blinkshield",
-    "source": "github",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "location": "Online / Italia",
-    "format": "Hackathon",
-    "prizes_hardware": [
-      "tin/blinkshield Pre-sign firewall for Solana Blinks & Actions with CoinGecko truth checks, Mainnet RPC simulation, prompt-injection sanitization, and Ed25519 + ML-DSA-87 receipts (Consumer Apps track)"
-    ],
-    "prizes_cash": [],
-    "prizes_other": [],
-    "team_size": "1-5",
-    "eligibility": "Open",
-    "description": "Pre-sign firewall for Solana Blinks & Actions with CoinGecko truth checks, Mainnet RPC simulation, prompt-injection sanitization, and Ed25519 + ML-DSA-87 receipts (Consumer Apps track).",
-    "tags": [
-      "github",
-      "open-source"
-    ],
-    "scraped_at": "2026-12-16T02:53:04.811346",
-    "hash_id": "30494c70f8d7"
-  },
-  {
-    "name": "MaksimGalatin/poisoned-data-firewall",
-    "url": "https://github.com/MaksimGalatin/poisoned-data-firewall",
-    "source": "github",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "location": "Online / Italia",
-    "format": "Hackathon",
-    "prizes_hardware": [
-      "ks instructions hidden in long-tail Solana token metadata, verifies claims with CoinGecko + Solana RPC, post-quantum signed verdicts"
-    ],
-    "prizes_cash": [],
-    "prizes_other": [],
-    "team_size": "1-5",
-    "eligibility": "Open",
-    "description": "Firewall for AI trading agents: blocks instructions hidden in long-tail Solana token metadata, verifies claims with CoinGecko + Solana RPC, post-quantum signed verdicts",
-    "tags": [
-      "github",
-      "open-source"
-    ],
-    "scraped_at": "2026-12-16T02:53:04.811360",
-    "hash_id": "3294c8fa5591"
-  },
-  {
-    "name": "MaksimGalatin/longtail-trust-index",
-    "url": "https://github.com/MaksimGalatin/longtail-trust-index",
-    "source": "github",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "location": "Online / Italia",
-    "format": "Hackathon",
-    "prizes_hardware": [
-      "ex of the newest Solana tokens: authorities, liquidity, clone pressure. Data by CoinGecko + Solana RPC, Ed25519 + ML-DSA-87."
-    ],
-    "prizes_cash": [],
-    "prizes_other": [],
-    "team_size": "1-5",
-    "eligibility": "Open",
-    "description": "Signed, reproducible trust index of the newest Solana tokens: authorities, liquidity, clone pressure. Data by CoinGecko + Solana RPC, Ed25519 + ML-DSA-87.",
-    "tags": [
-      "github",
-      "open-source"
-    ],
-    "scraped_at": "2026-12-16T02:53:04.811374",
-    "hash_id": "a56aea5a3ab6"
-  },
-  {
-    "name": "gafnts/factored-hackathon-2026-faro",
-    "url": "https://github.com/gafnts/factored-hackathon-2026-faro",
-    "source": "github",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "location": "Online / Italia",
-    "format": "Hackathon",
-    "prizes_hardware": [
-      "gafnts/factored-hackathon-2026-faro Faro, a card support agent in Spanish and Portuguese. It explains what the records say, blocks a"
-    ],
-    "prizes_cash": [],
-    "prizes_other": [],
-    "team_size": "1-5",
-    "eligibility": "Open",
-    "description": "Faro, a card support agent in Spanish and Portuguese. It explains what the records say, blocks a card only when its holder confirms, and hands off to a person with a structured case file",
-    "tags": [
-      "github",
-      "open-source"
-    ],
-    "scraped_at": "2026-12-16T02:53:04.811388",
-    "hash_id": "8e251c260479"
-  },
-  {
-    "name": "JoahanMorales/upiixia-agentic-kit",
-    "url": "https://github.com/JoahanMorales/upiixia-agentic-kit",
-    "source": "github",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "location": "Online / Italia",
-    "format": "Hackathon",
-    "prizes_hardware": [
-      "JoahanMorales/upiixia-agentic-kit The orchestration harness for multi-agent teams"
-    ],
-    "prizes_cash": [],
-    "prizes_other": [],
-    "team_size": "1-5",
-    "eligibility": "Open",
-    "description": "The orchestration harness for multi-agent teams",
-    "tags": [
-      "github",
-      "open-source"
-    ],
-    "scraped_at": "2026-12-16T02:53:04.811410",
-    "hash_id": "f5dde5aa9c3a"
-  },
-  {
-    "name": "rounak251/sajag",
-    "url": "https://github.com/rounak251/sajag",
-    "source": "github",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "location": "Online / Italia",
-    "format": "Hackathon",
-    "prizes_hardware": [
-      "rounak251/sajag Flood and drought early warning for Bihar. A blind test our ML model failed, and what rain forecasts did instead. Neura"
-    ],
-    "prizes_cash": [],
-    "prizes_other": [],
-    "team_size": "1-5",
-    "eligibility": "Open",
-    "description": "Flood and drought early warning for Bihar. A blind test our ML model failed, and what rain forecasts did instead. Neural Storm 2026, GP-03.",
-    "tags": [
-      "github",
-      "open-source"
-    ],
-    "scraped_at": "2026-12-16T02:53:04.811432",
-    "hash_id": "412e65e5f7dd"
-  },
-  {
-    "name": "ch-yousufali/AQX-Sports-Analytics-Hackathon",
-    "url": "https://github.com/ch-yousufali/AQX-Sports-Analytics-Hackathon",
-    "source": "github",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "location": "Online / Italia",
-    "format": "Hackathon",
-    "prizes_hardware": [
-      "ckathon CricketIQ: a live win-probability engine for T20 cricket, built ball by ball with machine learning for the AQX Sports Analytics Hackathon."
-    ],
-    "prizes_cash": [],
-    "prizes_other": [],
-    "team_size": "1-5",
-    "eligibility": "Open",
-    "description": "CricketIQ: a live win-probability engine for T20 cricket, built ball by ball with machine learning for the AQX Sports Analytics Hackathon.",
-    "tags": [
-      "github",
-      "open-source"
-    ],
-    "scraped_at": "2026-12-16T02:53:04.811444",
-    "hash_id": "8ff066878950"
-  },
-  {
-    "name": "gabrielemartorano04/MACH_cmdCcmdV",
-    "url": "https://github.com/gabrielemartorano04/MACH_cmdCcmdV",
-    "source": "github",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "location": "Online / Italia",
-    "format": "Hackathon",
-    "prizes_hardware": [
-      "gabrielemartorano04/MACH_cmdCcmdV 5-agent AI healthcare coordination network (ASST Brera) for Milano Agentic"
-    ],
-    "prizes_cash": [],
-    "prizes_other": [],
-    "team_size": "1-5",
-    "eligibility": "Open",
-    "description": "5-agent AI healthcare coordination network (ASST Brera) for Milano Agentic City Hackathon – 133 tests, 2,176 cases/min",
-    "tags": [
-      "github",
-      "open-source"
-    ],
-    "scraped_at": "2026-12-16T02:53:04.811458",
-    "hash_id": "ea22404a7370"
+    "scraped_at": "2026-12-16T17:52:33.657372",
+    "hash_id": "d657cab5ef05"
   }
 ]
