@@ -1,0 +1,367 @@
+[
+  {
+    "name": "preettaneja/sakshi",
+    "url": "https://github.com/preettaneja/sakshi",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "preettaneja/sakshi A public proof ledger for public assets: offline-first, device-signed, hash-chained inspection records anyone can verify."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A public proof ledger for public assets: offline-first, device-signed, hash-chained inspection records anyone can verify.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-19T13:02:59.480474",
+    "hash_id": "7266d09014a3"
+  },
+  {
+    "name": "xkreyss-arch/hour-zero-solana",
+    "url": "https://github.com/xkreyss-arch/hour-zero-solana",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "xkreyss-arch/hour-zero-solana Hour Zero: 65 hours later, only 4 of 489 Solana pools still clear the alive ba"
+    ],
+    "prizes_cash": [
+      "ro-solana Hour Zero: 65 hours later, only 4 of 489 Solana pools still clear the alive bar (reserve ≥$1,000, 24h volume ≥$10, ≥2 trades). Six snapshots pooled Δ1h +4.91pp as of 13 Dec (one refresh +20."
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Hour Zero: 65 hours later, only 4 of 489 Solana pools still clear the alive bar (reserve ≥$1,000, 24h volume ≥$10, ≥2 trades). Six snapshots pooled Δ1h +4.91pp as of 13 Dec (one refresh +20.45pp — birth-slice noise); flat first hour is pump.fun-only. CoinGecko data, Long Tail Hackathon Analytics track.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-19T13:02:59.480549",
+    "hash_id": "0271e3a6c543"
+  },
+  {
+    "name": "neevmodh/haanji-voice",
+    "url": "https://github.com/neevmodh/haanji-voice",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "vmodh/haanji-voice HaanJi: multilingual inbound voice agent for banking (Hindi, English, Hinglish, Marathi, Gujarati). The AI talks, the Policy Gate decides. Live demo, 276 tests, 0 control violations"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "HaanJi: multilingual inbound voice agent for banking (Hindi, English, Hinglish, Marathi, Gujarati). The AI talks, the Policy Gate decides. Live demo, 276 tests, 0 control violations. AUreka by AU Small Finance Bank, Track 3.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-19T13:02:59.480568",
+    "hash_id": "6160b8e25587"
+  },
+  {
+    "name": "AbdulAlharbi/exec-advisor",
+    "url": "https://github.com/AbdulAlharbi/exec-advisor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AbdulAlharbi/exec-advisor Multi-agent AI executive advisor: grounded findings, adversarial review, computed"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent AI executive advisor: grounded findings, adversarial review, computed change detection.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-19T13:02:59.480594",
+    "hash_id": "7eb5266e9a60"
+  },
+  {
+    "name": "Prashant-thakur77/AccessCast",
+    "url": "https://github.com/Prashant-thakur77/AccessCast",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "with sounds, easy-read, and Hindi, Italian, Spanish, French and Portuguese versions. Gemma 4 31B on AMD Token Factory writes, code checks every line, a person approves."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "One video, made for every viewer: audio description (with extended description), captions with sounds, easy-read, and Hindi, Italian, Spanish, French and Portuguese versions. Gemma 4 31B on AMD Token Factory writes, code checks every line, a person approves.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-19T13:02:59.480613",
+    "hash_id": "b1e14fe7e628"
+  },
+  {
+    "name": "muhammadjinanalfaren-dotcom/patchwright",
+    "url": "https://github.com/muhammadjinanalfaren-dotcom/patchwright",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "muhammadjinanalfaren-dotcom/patchwright Scans the lines a change adds for leaked secrets and common vulnerabilities,"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Scans the lines a change adds for leaked secrets and common vulnerabilities, and returns patches that are validated before you see them.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-19T13:02:59.480647",
+    "hash_id": "b596c6a0978c"
+  },
+  {
+    "name": "arrnaya/AgentRIA",
+    "url": "https://github.com/arrnaya/AgentRIA",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "arrnaya/AgentRIA RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence o"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence on The Graph, Hedera x402, and ENSv2. Built for ETHGlobal Online 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-19T13:02:59.480671",
+    "hash_id": "c0c250fdc86a"
+  },
+  {
+    "name": "IRF-Labs/SolarSizer-AI",
+    "url": "https://github.com/IRF-Labs/SolarSizer-AI",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "IRF-Labs/SolarSizer-AI Engineering-grade solar sizing assistant for Pakistan: deterministic Python engine + Groq"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Engineering-grade solar sizing assistant for Pakistan: deterministic Python engine + Groq agent + Streamlit app.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-19T13:02:59.480684",
+    "hash_id": "6a240d1248a2"
+  },
+  {
+    "name": "JosephJonathanFernandes/rural-speed-auditor",
+    "url": "https://github.com/JosephJonathanFernandes/rural-speed-auditor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "hazards using IRC:73 physics, OpenStreetMap geometry, monsoon/night sensitivity, elevation-adjusted SSD, and costed PWD intervention plans with CMF-based budget optimisation.",
+      "speed-auditor PoC auditing rural Odisha highways (NH-55, SH-65, NH-26 ghat) for speed-transition hazards using IRC:73 physics, OpenStreetMap geometry, monsoon/night sensitivity, elevation-adjusted SSD"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "PoC auditing rural Odisha highways (NH-55, SH-65, NH-26 ghat) for speed-transition hazards using IRC:73 physics, OpenStreetMap geometry, monsoon/night sensitivity, elevation-adjusted SSD, and costed PWD intervention plans with CMF-based budget optimisation.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-19T13:02:59.480707",
+    "hash_id": "85c4158396a1"
+  },
+  {
+    "name": "furqan-y-khan/pawpledge",
+    "url": "https://github.com/furqan-y-khan/pawpledge",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "furqan-y-khan/pawpledge PawPledge — on-device AI that turns boops into funding for PetFinder.my shelters and rescuers (PetFinder.my – AI Fu"
+    ],
+    "prizes_cash": [
+      "furqan-y-khan/pawpledge PawPledge — on-device AI that turns boops into funding for PetFinder.my shelters and rescuers (PetFinder.my – AI Fur Good 2027 entry)"
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "PawPledge — on-device AI that turns boops into funding for PetFinder.my shelters and rescuers (PetFinder.my – AI Fur Good 2027 entry)",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-19T13:02:59.480724",
+    "hash_id": "1174122ff263"
+  },
+  {
+    "name": "PhylippusRex/noctis",
+    "url": "https://github.com/PhylippusRex/noctis",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "PhylippusRex/noctis An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence. ",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-19T13:02:59.480736",
+    "hash_id": "88a425806afb"
+  },
+  {
+    "name": "stuffdealerog-collab/kairon",
+    "url": "https://github.com/stuffdealerog-collab/kairon",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "stuffdealerog-collab/kairon A phone at the till listens to the whole shift. In the evening the owner sees which guests were never"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A phone at the till listens to the whole shift. In the evening the owner sees which guests were never offered anything extra.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-19T13:02:59.480749",
+    "hash_id": "a9810a0309f0"
+  },
+  {
+    "name": "IlkkaDeveloper009/vivavoice-ai",
+    "url": "https://github.com/IlkkaDeveloper009/vivavoice-ai",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ingual AI Voice Examiner & Oral Defense Simulator powered by Google Gemini and Streamlit. Built for Arbiter Hacks V1."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multilingual AI Voice Examiner & Oral Defense Simulator powered by Google Gemini and Streamlit. Built for Arbiter Hacks V1.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-19T13:02:59.480762",
+    "hash_id": "5df279f7c5b0"
+  },
+  {
+    "name": "aryantyagi2211/OfferChecking",
+    "url": "https://github.com/aryantyagi2211/OfferChecking",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "aryantyagi2211/OfferChecking Verify job, internship & freelance offers in real time. Extracts claims"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Verify job, internship & freelance offers in real time. Extracts claims from text, shared screens, files, or Gmail and cross-checks them against live You.com citations and deterministic recruitment scam rules.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-19T13:02:59.480787",
+    "hash_id": "c5c2fe6d999b"
+  },
+  {
+    "name": "IamHarrie-Labs/hanko",
+    "url": "https://github.com/IamHarrie-Labs/hanko",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "IamHarrie-Labs/hanko An agent that files receipts. RYO-CHAN Hackathon 2026."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "An agent that files receipts. RYO-CHAN Hackathon 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-19T13:02:59.480796",
+    "hash_id": "1eb7d4a1a9df"
+  }
+]
