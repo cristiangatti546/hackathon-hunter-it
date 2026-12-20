@@ -1,0 +1,340 @@
+[
+  {
+    "name": "ARYAN10227/kohra",
+    "url": "https://github.com/ARYAN10227/kohra",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ARYAN10227/kohra Which stretch of the Delhi–Agra Yamuna Expressway fogs over tonight, hour by hour,"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Which stretch of the Delhi–Agra Yamuna Expressway fogs over tonight, hour by hour, and when the night bus can safely leave. Live on AWS Lambda; AWS × WeMakeDevs Winter Hacks 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-20T13:09:32.248707",
+    "hash_id": "f7883ae67d7f"
+  },
+  {
+    "name": "Ayush24katiyar/fog-mode",
+    "url": "https://github.com/Ayush24katiyar/fog-mode",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Ayush24katiyar/fog-mode Fog Mode - know before your connection is at risk. Two-leg Indian Railways winter connec"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Fog Mode - know before your connection is at risk. Two-leg Indian Railways winter connection companion: staleness-aware risk engine, platform-change model, next-service ranking. FastAPI + Next.js + AWS Lambda/DynamoDB/EventBridge Scheduler/SNS (SAM).",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-20T13:09:32.248795",
+    "hash_id": "baff22d50eb2"
+  },
+  {
+    "name": "AyishathNahda/WinterGuard-AI",
+    "url": "https://github.com/AyishathNahda/WinterGuard-AI",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AyishathNahda/WinterGuard-AI Personalised outdoor activity planner that combines weather forecasts, air quality and a cust"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Personalised outdoor activity planner that combines weather forecasts, air quality and a custom RiskShield scoring engine to recommend suitable activity times. Built with React, FastAPI and AWS SAM for AWS Winter Hacks 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-20T13:09:32.248821",
+    "hash_id": "7f43f28db611"
+  },
+  {
+    "name": "Saranyanalluri/WinterGrid",
+    "url": "https://github.com/Saranyanalluri/WinterGrid",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Saranyanalluri/WinterGrid A winter relief logistics platform for resource allocation, volunteer routi"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A winter relief logistics platform for resource allocation, volunteer routing and disruption recovery, built with OR-Tools and AWS SAM.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-20T13:09:32.248839",
+    "hash_id": "ca50472c3c3e"
+  },
+  {
+    "name": "tuozhekongqi/Saitu",
+    "url": "https://github.com/tuozhekongqi/Saitu",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "tuozhekongqi/Saitu 赛途 · 面向软件竞赛的本地工作台，核对公告、生成可运行的业务原型、验证多用户权限并整理交付证据。Local-first toolkit for software competitions."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "赛途 · 面向软件竞赛的本地工作台，核对公告、生成可运行的业务原型、验证多用户权限并整理交付证据。Local-first toolkit for software competitions.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-20T13:09:32.248859",
+    "hash_id": "c9b27d783a5c"
+  },
+  {
+    "name": "ayushkumar9122006/blanket-run-winterhack",
+    "url": "https://github.com/ayushkumar9122006/blanket-run-winterhack",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ayushkumar9122006/blanket-run-winterhack Coordinates donated blankets: collection points, shelters and volun"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Coordinates donated blankets: collection points, shelters and volunteers, with safe claims and live updates. AWS (Amplify, Cognito, API Gateway, Lambda, DynamoDB). Winter Hacks 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-20T13:09:32.248879",
+    "hash_id": "43a465b28a09"
+  },
+  {
+    "name": "adhipatya3552/kfsguard",
+    "url": "https://github.com/adhipatya3552/kfsguard",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "adhipatya3552/kfsguard Loan-document analysis prototype: upload a KFS, get an evidence-traced independent nominal APR,"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Loan-document analysis prototype: upload a KFS, get an evidence-traced independent nominal APR, disclosure checks & EN/HI reports. Same 18% headline → 24.48% vs 18.00% from a ₹3,000 fee. FastAPI + Next.js. GIFT FutureLab 2026–27 prototype; not RBI-certified.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-20T13:09:32.248909",
+    "hash_id": "44acb8e6fafe"
+  },
+  {
+    "name": "AYSHA0021/utility-bill-decoder",
+    "url": "https://github.com/AYSHA0021/utility-bill-decoder",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Reads Pakistani electricity bill photos (K-Electric, LESCO, IESCO) into structured JSON and answers questions about them with Gemini Flash-Lite vision. Women Tech Quest 2026."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Reads Pakistani electricity bill photos (K-Electric, LESCO, IESCO) into structured JSON and answers questions about them with Gemini Flash-Lite vision. Women Tech Quest 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-20T13:09:32.248931",
+    "hash_id": "6cbc38bc1146"
+  },
+  {
+    "name": "tejasbhor/migrationguard-ai",
+    "url": "https://github.com/tejasbhor/migrationguard-ai",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "tejasbhor/migrationguard-ai Hackathon prototype that checks e-commerce data for discrepancies after a migration and sugge"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Hackathon prototype that checks e-commerce data for discrepancies after a migration and suggests actions for review.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-20T13:09:32.248963",
+    "hash_id": "43d62f1e8660"
+  },
+  {
+    "name": "tejasbhor/DocNearby",
+    "url": "https://github.com/tejasbhor/DocNearby",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "tejasbhor/DocNearby Hackathon prototype for finding nearby doctors by symptom and location. Built with Django and R"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Hackathon prototype for finding nearby doctors by symptom and location. Built with Django and React.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-20T13:09:32.248978",
+    "hash_id": "c1bfbcfaa001"
+  },
+  {
+    "name": "xkreyss-arch/hour-zero-solana",
+    "url": "https://github.com/xkreyss-arch/hour-zero-solana",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "xkreyss-arch/hour-zero-solana Hour Zero: 65 hours later, only 4 of 489 Solana pools still clear the alive ba"
+    ],
+    "prizes_cash": [
+      "ro-solana Hour Zero: 65 hours later, only 4 of 489 Solana pools still clear the alive bar (reserve ≥$1,000, 24h volume ≥$10, ≥2 trades). Six snapshots pooled Δ1h +4.91pp as of 13 Dec (one refresh +20."
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Hour Zero: 65 hours later, only 4 of 489 Solana pools still clear the alive bar (reserve ≥$1,000, 24h volume ≥$10, ≥2 trades). Six snapshots pooled Δ1h +4.91pp as of 13 Dec (one refresh +20.45pp — birth-slice noise); flat first hour is pump.fun-only. CoinGecko data, Long Tail Hackathon Analytics track.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-20T13:09:32.249022",
+    "hash_id": "6b08e969b182"
+  },
+  {
+    "name": "IRF-Labs/SolarSizer-AI",
+    "url": "https://github.com/IRF-Labs/SolarSizer-AI",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "IRF-Labs/SolarSizer-AI Engineering-grade solar sizing assistant for Pakistan: deterministic Python engine + Groq"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Engineering-grade solar sizing assistant for Pakistan: deterministic Python engine + Groq agent + Streamlit app.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-20T13:09:32.249038",
+    "hash_id": "d0743cbe40bd"
+  },
+  {
+    "name": "AbdulAlharbi/exec-advisor",
+    "url": "https://github.com/AbdulAlharbi/exec-advisor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AbdulAlharbi/exec-advisor Multi-agent AI executive advisor: grounded findings, adversarial review, computed"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent AI executive advisor: grounded findings, adversarial review, computed change detection.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-20T13:09:32.249053",
+    "hash_id": "a9f749a7c4aa"
+  },
+  {
+    "name": "arrnaya/AgentRIA",
+    "url": "https://github.com/arrnaya/AgentRIA",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "arrnaya/AgentRIA RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence o"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence on The Graph, Hedera x402, and ENSv2. Built for ETHGlobal Online 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-20T13:09:32.249105",
+    "hash_id": "cefb0288067a"
+  }
+]
