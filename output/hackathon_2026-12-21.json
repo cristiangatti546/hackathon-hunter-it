@@ -1,0 +1,314 @@
+[
+  {
+    "name": "vnmoorthy/secondlight",
+    "url": "https://github.com/vnmoorthy/secondlight",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "vnmoorthy/secondlight Two AI models build the hard part separately. The best one ships. The other becomes its permanent checker. A dark factory of"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Two AI models build the hard part separately. The best one ships. The other becomes its permanent checker. A dark factory of five coding agents in one BAND room, hands off from a single message.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-21T16:46:19.870822",
+    "hash_id": "073ba63b4fbf"
+  },
+  {
+    "name": "Hkate777/GrantFlow-AI-Agent-Challenge",
+    "url": "https://github.com/Hkate777/GrantFlow-AI-Agent-Challenge",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [],
+    "prizes_cash": [
+      "Hkate777/GrantFlow-AI-Agent-Challenge GrantFlow 場景16申請評審與項目管理流程自動化Agent：多渠道受理、合規審查、交叉驗證、評審彙總、項目追蹤，支援15地區、多模型與"
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "GrantFlow 場景16申請評審與項目管理流程自動化Agent：多渠道受理、合規審查、交叉驗證、評審彙總、項目追蹤，支援15地區、多模型與私隱去識別化。",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-21T16:46:19.870888",
+    "hash_id": "45b7be16ee74"
+  },
+  {
+    "name": "Deffult/PulSar",
+    "url": "https://github.com/Deffult/PulSar",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Deffult/PulSar Anonymous campus service reporting. A student reports a broken thing in ten seconds, neighbours c"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Anonymous campus service reporting. A student reports a broken thing in ten seconds, neighbours confirm it, and staff get one ranked queue with the reason for every row. FastAPI, React, Arabic and English, privacy by design.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-21T16:46:19.870930",
+    "hash_id": "f504d55fd8ab"
+  },
+  {
+    "name": "iauh23/samajh",
+    "url": "https://github.com/iauh23/samajh",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "iauh23/samajh Local-first Grade 5 fraction misconception radar - anonymous handwritten exit tickets, local qwen3-vl:8b transcription, deterministic rules, bilin"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Local-first Grade 5 fraction misconception radar - anonymous handwritten exit tickets, local qwen3-vl:8b transcription, deterministic rules, bilingual reteach lessons. Bano Qabil x Alibaba Cloud AI Hackathon 2026 national qualifier.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-21T16:46:19.870962",
+    "hash_id": "8d7efa4f0607"
+  },
+  {
+    "name": "Nazevoip/liquidity-mirage",
+    "url": "https://github.com/Nazevoip/liquidity-mirage",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "How much of the liquidity Solana pools report is really there? Daily onchain check with CoinGecko market prices."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "How much of the liquidity Solana pools report is really there? Daily onchain check with CoinGecko market prices.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-21T16:46:19.871000",
+    "hash_id": "3fe6c7d0c6b8"
+  },
+  {
+    "name": "Pyhroff/lucid-housing-ai",
+    "url": "https://github.com/Pyhroff/lucid-housing-ai",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [],
+    "prizes_cash": [
+      "Pyhroff/lucid-housing-ai Multilingual neuro-symbolic assistant that helps people navigate housing support safely - reasons over cited offic"
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multilingual neuro-symbolic assistant that helps people navigate housing support safely - reasons over cited official rules, catches scams, resists prompt-injection, and reports its own measured accuracy.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-21T16:46:19.871027",
+    "hash_id": "480f5e6615e0"
+  },
+  {
+    "name": "atomicbyte2-ai/solana-survival-report",
+    "url": "https://github.com/atomicbyte2-ai/solana-survival-report",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "new Solana tokens live? Hourly open-data survival report built on CoinGecko onchain data + Solana RPC."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "How long do new Solana tokens live? Hourly open-data survival report built on CoinGecko onchain data + Solana RPC.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-21T16:46:19.871064",
+    "hash_id": "43234e218181"
+  },
+  {
+    "name": "preettaneja/sakshi",
+    "url": "https://github.com/preettaneja/sakshi",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "preettaneja/sakshi A public proof ledger for public assets: offline-first, device-signed, hash-chained inspection records anyone can verify."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A public proof ledger for public assets: offline-first, device-signed, hash-chained inspection records anyone can verify.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-21T16:46:19.871085",
+    "hash_id": "e770abb0e0c9"
+  },
+  {
+    "name": "pintu544/darkroom",
+    "url": "https://github.com/pintu544/darkroom",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "pintu544/darkroom Darkroom: four-seat dark coding factory (Planner/Builder/Checker/Shipper) with Exposure back"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Darkroom: four-seat dark coding factory (Planner/Builder/Checker/Shipper) with Exposure backend stage-1",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-21T16:46:19.871130",
+    "hash_id": "273c35e38e2a"
+  },
+  {
+    "name": "claydash/hackathon-grandmaster",
+    "url": "https://github.com/claydash/hackathon-grandmaster",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "claydash/hackathon-grandmaster Claude Code skills that run a hackathon end to end: ideas, parallel build agents, double review, demo video, self-improving retros."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Claude Code skills that run a hackathon end to end: ideas, parallel build agents, double review, demo video, self-improving retros.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-21T16:46:19.871151",
+    "hash_id": "29f604f543c1"
+  },
+  {
+    "name": "haresh-sai06/phalanx",
+    "url": "https://github.com/haresh-sai06/phalanx",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "haresh-sai06/phalanx Autonomous multi-persona QA & security testing swarm — HackFusion 2026"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Autonomous multi-persona QA & security testing swarm — HackFusion 2026",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-21T16:46:19.871173",
+    "hash_id": "5dfab64b17c3"
+  },
+  {
+    "name": "AbdulAlharbi/exec-advisor",
+    "url": "https://github.com/AbdulAlharbi/exec-advisor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AbdulAlharbi/exec-advisor Multi-agent AI executive advisor: grounded findings, adversarial review, computed"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent AI executive advisor: grounded findings, adversarial review, computed change detection.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-21T16:46:19.871191",
+    "hash_id": "f9c9bde99a18"
+  },
+  {
+    "name": "aaaaaron29/papertrail",
+    "url": "https://github.com/aaaaaron29/papertrail",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "aaaaaron29/papertrail Multi-agent research assistant (LangGraph, Streamlit) for literature analysis and"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent research assistant (LangGraph, Streamlit) for literature analysis and design critique. Built at a hackathon.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-21T16:46:19.871251",
+    "hash_id": "f7d030caf108"
+  }
+]
