@@ -1,0 +1,314 @@
+[
+  {
+    "name": "hugojuanola/ainahack26-digui-voice-agent",
+    "url": "https://github.com/hugojuanola/ainahack26-digui-voice-agent",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "hugojuanola/ainahack26-digui-voice-agent Aina Hack 2026: Catalan/Spanish speech-to-speech phone agent (Whisper ASR, Salamandra-7B + LoRA, MCP tools, TTS)"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Aina Hack 2026: Catalan/Spanish speech-to-speech phone agent (Whisper ASR, Salamandra-7B + LoRA, MCP tools, TTS)",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-22T14:53:18.491695",
+    "hash_id": "e937de145dcc"
+  },
+  {
+    "name": "MBOLANG30/layoutproof-expense-agent",
+    "url": "https://github.com/MBOLANG30/layoutproof-expense-agent",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "MBOLANG30/layoutproof-expense-agent Local screenshot-only computer-use agent powered by QVAC VisionPsy2-850M: fills an expense form across original/mirrored/s"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Local screenshot-only computer-use agent powered by QVAC VisionPsy2-850M: fills an expense form across original/mirrored/shuffled layouts and stops on missing/ambiguous Save. 3/3 layouts, 2/2 correct stops, 0 wrong clicks.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-22T14:53:18.491773",
+    "hash_id": "3ef0cb2affbf"
+  },
+  {
+    "name": "stephane-boulanger/medical-insurance-analysis",
+    "url": "https://github.com/stephane-boulanger/medical-insurance-analysis",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "stephane-boulanger/medical-insurance-analysis Exploratory analysis of US medical insurance charges with a Python pipeline and a Streamlit dashboard (bootcamp hackathon, Oct 2025)"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Exploratory analysis of US medical insurance charges with a Python pipeline and a Streamlit dashboard (bootcamp hackathon, Oct 2025)",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-22T14:53:18.491792",
+    "hash_id": "62d04ecd226b"
+  },
+  {
+    "name": "JoahanMorales/upiixia-agentic-kit",
+    "url": "https://github.com/JoahanMorales/upiixia-agentic-kit",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "JoahanMorales/upiixia-agentic-kit The orchestration harness for multi-agent teams"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "The orchestration harness for multi-agent teams",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-22T14:53:18.491819",
+    "hash_id": "ef2dc45226fc"
+  },
+  {
+    "name": "AbdulAlharbi/exec-advisor",
+    "url": "https://github.com/AbdulAlharbi/exec-advisor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AbdulAlharbi/exec-advisor Multi-agent AI executive advisor: grounded findings, adversarial review, computed"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent AI executive advisor: grounded findings, adversarial review, computed change detection.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-22T14:53:18.491849",
+    "hash_id": "0f2b38f6fc0c"
+  },
+  {
+    "name": "SVamseekar/maxx-pay",
+    "url": "https://github.com/SVamseekar/maxx-pay",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "SVamseekar/maxx-pay Group buying with PayPal holds and AI negotiation: each buyer pays only their allocated"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Group buying with PayPal holds and AI negotiation: each buyer pays only their allocated price, never more than their hold, or nothing if no deal closes. PayPal AI Hackathon entry.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-22T14:53:18.491866",
+    "hash_id": "a709c0ed817a"
+  },
+  {
+    "name": "NormalGuy749/trialquest",
+    "url": "https://github.com/NormalGuy749/trialquest",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "NormalGuy749/trialquest A study game: answer, then prove you know why. AI writes and checks the questions from your ow"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A study game: answer, then prove you know why. AI writes and checks the questions from your own notes, and the proof is always a real sentence of them.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-22T14:53:18.491881",
+    "hash_id": "81895de1922e"
+  },
+  {
+    "name": "arrnaya/AgentRIA",
+    "url": "https://github.com/arrnaya/AgentRIA",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "arrnaya/AgentRIA RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence o"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence on The Graph, Hedera x402, and ENSv2. Built for ETHGlobal Online 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-22T14:53:18.491902",
+    "hash_id": "bd8b087b1812"
+  },
+  {
+    "name": "HumanoidAppLab/GDG-Hackathon",
+    "url": "https://github.com/HumanoidAppLab/GDG-Hackathon",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "HumanoidAppLab/GDG-Hackathon Google Developers Group Windsor Build with AI Hackathon Starter Project"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Google Developers Group Windsor Build with AI Hackathon Starter Project",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-22T14:53:18.491935",
+    "hash_id": "f8eb133ecbbc"
+  },
+  {
+    "name": "PhylippusRex/noctis",
+    "url": "https://github.com/PhylippusRex/noctis",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "PhylippusRex/noctis An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence. ",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-22T14:53:18.491949",
+    "hash_id": "204d3db384b7"
+  },
+  {
+    "name": "panshularora/Acentra_HackForgeAI",
+    "url": "https://github.com/panshularora/Acentra_HackForgeAI",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "panshularora/Acentra_HackForgeAI ClaimsWatch: real-time log anomaly detector with a WebSocket alert dashboa"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "ClaimsWatch: real-time log anomaly detector with a WebSocket alert dashboard and AWS SNS / CloudWatch delivery",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-22T14:53:18.491963",
+    "hash_id": "1863aff15692"
+  },
+  {
+    "name": "panshularora/ACENTRA_ClaimShield_Nexus",
+    "url": "https://github.com/panshularora/ACENTRA_ClaimShield_Nexus",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "panshularora/ACENTRA_ClaimShield_Nexus Fraud-review desk for Medicaid-style claims: rules, peer anomalies,"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Fraud-review desk for Medicaid-style claims: rules, peer anomalies, case graphs and a hash-chained audit log",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-22T14:53:18.491976",
+    "hash_id": "b01dacfcb5b3"
+  },
+  {
+    "name": "kmt9967/verdict-agent",
+    "url": "https://github.com/kmt9967/verdict-agent",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "kmt9967/verdict-agent VERDICT: proof-carrying ad-budget allocation agent (HackerRank Orchestrate Dec 2026, rank #245, Top 5.5%). Synthetic"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "VERDICT: proof-carrying ad-budget allocation agent (HackerRank Orchestrate Dec 2026, rank #245, Top 5.5%). Synthetic demo data only.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-22T14:53:18.492010",
+    "hash_id": "63abad8b97dd"
+  }
+]
