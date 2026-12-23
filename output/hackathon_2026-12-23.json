@@ -1,0 +1,317 @@
+[
+  {
+    "name": "akashdeep62992-star/laal-batti",
+    "url": "https://github.com/akashdeep62992-star/laal-batti",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "akashdeep62992-star/laal-batti Paste a GitHub PR link: Laal Batti tells you whose fault each red CI job is (your chan"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Paste a GitHub PR link: Laal Batti tells you whose fault each red CI job is (your change, a project rule, or not your fault).",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-23T14:44:44.513441",
+    "hash_id": "316d1ac90e68"
+  },
+  {
+    "name": "kadian-arch/checkam",
+    "url": "https://github.com/kadian-arch/checkam",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "kadian-arch/checkam Free scam checker for Cameroon in English and French. Checks suspicious messages agains"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Free scam checker for Cameroon in English and French. Checks suspicious messages against real scam reports. Multi-agent, open source.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-23T14:44:44.513525",
+    "hash_id": "e216fe5b4cbd"
+  },
+  {
+    "name": "redajelfa13/vericlaim",
+    "url": "https://github.com/redajelfa13/vericlaim",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "redajelfa13/vericlaim VeriClaim: traceable AI car-insurance claim triage (AXA HackShield 2026)"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "VeriClaim: traceable AI car-insurance claim triage (AXA HackShield 2026)",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-23T14:44:44.513558",
+    "hash_id": "0b70e38f3140"
+  },
+  {
+    "name": "idkjashan/Satark",
+    "url": "https://github.com/idkjashan/Satark",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "idkjashan/Satark Hackathon build: voice-first bilingual (EN/HI) PWA checking investment scams via SEBI/NSE regist"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Hackathon build: voice-first bilingual (EN/HI) PWA checking investment scams via SEBI/NSE registries, MCP agent & simulators.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-23T14:44:44.513575",
+    "hash_id": "8467b57e6cb4"
+  },
+  {
+    "name": "preettaneja/sakshi",
+    "url": "https://github.com/preettaneja/sakshi",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "preettaneja/sakshi A public proof ledger for public assets: offline-first, device-signed, hash-chained inspection records anyone can verify."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A public proof ledger for public assets: offline-first, device-signed, hash-chained inspection records anyone can verify.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-23T14:44:44.513594",
+    "hash_id": "3c22646fa857"
+  },
+  {
+    "name": "AbdulAlharbi/exec-advisor",
+    "url": "https://github.com/AbdulAlharbi/exec-advisor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AbdulAlharbi/exec-advisor Multi-agent AI executive advisor: grounded findings, adversarial review, computed"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent AI executive advisor: grounded findings, adversarial review, computed change detection.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-23T14:44:44.513628",
+    "hash_id": "4a930d858f7d"
+  },
+  {
+    "name": "HumanoidAppLab/GDG-Hackathon",
+    "url": "https://github.com/HumanoidAppLab/GDG-Hackathon",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "HumanoidAppLab/GDG-Hackathon Google Developers Group Windsor Build with AI Hackathon Starter Project"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Google Developers Group Windsor Build with AI Hackathon Starter Project",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-23T14:44:44.513664",
+    "hash_id": "da8a2deb69d6"
+  },
+  {
+    "name": "arrnaya/AgentRIA",
+    "url": "https://github.com/arrnaya/AgentRIA",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "arrnaya/AgentRIA RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence o"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence on The Graph, Hedera x402, and ENSv2. Built for ETHGlobal Online 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-23T14:44:44.513712",
+    "hash_id": "641dea9e7a4f"
+  },
+  {
+    "name": "PhylippusRex/noctis",
+    "url": "https://github.com/PhylippusRex/noctis",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "PhylippusRex/noctis An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence. ",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-23T14:44:44.513752",
+    "hash_id": "785f21545e36"
+  },
+  {
+    "name": "TejasS1233/iicpc-ai-interviewer",
+    "url": "https://github.com/TejasS1233/iicpc-ai-interviewer",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "TejasS1233/iicpc-ai-interviewer Evidence-first AI interviewer: verifies resume claims against code and build logs,"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Evidence-first AI interviewer: verifies resume claims against code and build logs, scores answers with deterministic rubrics, and cites every finding.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-23T14:44:44.513771",
+    "hash_id": "2157c8a272dd"
+  },
+  {
+    "name": "NormalGuy749/trialquest",
+    "url": "https://github.com/NormalGuy749/trialquest",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "NormalGuy749/trialquest A study game: answer, then prove you know why. AI writes and checks the questions from your ow"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A study game: answer, then prove you know why. AI writes and checks the questions from your own notes, and the proof is always a real sentence of them.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-23T14:44:44.513788",
+    "hash_id": "d29c597c2da8"
+  },
+  {
+    "name": "Markoksa/Fursa",
+    "url": "https://github.com/Markoksa/Fursa",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ents: internships, scholarships and hackathons from 13 open sources, filtered by country, with Telegram alerts.",
+      "Markoksa/Fursa Opportunity board for students: internships, scholarships and hackathons from 13 open"
+    ],
+    "prizes_cash": [
+      "Markoksa/Fursa Opportunity board for students: internships, scholarships and hackathons from 13 open sources, filtered by country, with Telegram alerts."
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Opportunity board for students: internships, scholarships and hackathons from 13 open sources, filtered by country, with Telegram alerts.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-23T14:44:44.513807",
+    "hash_id": "4d3d60b88cf8"
+  },
+  {
+    "name": "MaksimGalatin/longtail-trust-index",
+    "url": "https://github.com/MaksimGalatin/longtail-trust-index",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ex of the newest Solana tokens: authorities, liquidity, clone pressure. Data by CoinGecko + Solana RPC, Ed25519 + ML-DSA-87."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Signed, reproducible trust index of the newest Solana tokens: authorities, liquidity, clone pressure. Data by CoinGecko + Solana RPC, Ed25519 + ML-DSA-87.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-23T14:44:44.513825",
+    "hash_id": "134cb168ac31"
+  }
+]
