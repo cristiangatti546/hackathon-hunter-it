@@ -1,0 +1,269 @@
+[
+  {
+    "name": "Mustafa-git05/Ghazal-Bottleneck-Detector",
+    "url": "https://github.com/Mustafa-git05/Ghazal-Bottleneck-Detector",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Mustafa-git05/Ghazal-Bottleneck-Detector Machine learning model that finds where multi-step processes get stuck, classifies their outcomes and forecast"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Machine learning model that finds where multi-step processes get stuck, classifies their outcomes and forecasts stagnation. Built for the InnovateX TDRA Hackathon.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-24T14:45:10.095821",
+    "hash_id": "13736fc44a34"
+  },
+  {
+    "name": "charvi94/WinterRescue-AI",
+    "url": "https://github.com/charvi94/WinterRescue-AI",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "charvi94/WinterRescue-AI AI-powered cold-wave emergency management platform leveraging AWS Strands Age"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "AI-powered cold-wave emergency management platform leveraging AWS Strands Agents, intelligent resource allocation, priority scheduling, geospatial analytics, and route optimization. Built for WeMakeDevs Winter Hacks 2026 × AWS Builder Center.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-24T14:45:10.095892",
+    "hash_id": "694bcaa83097"
+  },
+  {
+    "name": "Hkate777/GrantFlow-AI-Agent-Challenge",
+    "url": "https://github.com/Hkate777/GrantFlow-AI-Agent-Challenge",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [],
+    "prizes_cash": [
+      "Hkate777/GrantFlow-AI-Agent-Challenge GrantFlow 場景16申請評審與項目管理流程自動化Agent：多渠道受理、合規審查、交叉驗證、評審彙總、項目追蹤，支援15地區、多模型與"
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "GrantFlow 場景16申請評審與項目管理流程自動化Agent：多渠道受理、合規審查、交叉驗證、評審彙總、項目追蹤，支援15地區、多模型與私隱去識別化。",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-24T14:45:10.095912",
+    "hash_id": "86bf82318f04"
+  },
+  {
+    "name": "AbdulAlharbi/exec-advisor",
+    "url": "https://github.com/AbdulAlharbi/exec-advisor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AbdulAlharbi/exec-advisor Multi-agent AI executive advisor: grounded findings, adversarial review, computed"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent AI executive advisor: grounded findings, adversarial review, computed change detection.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-24T14:45:10.095959",
+    "hash_id": "4fd03d048f12"
+  },
+  {
+    "name": "FairVenue/fairvenue-agent-kit",
+    "url": "https://github.com/FairVenue/fairvenue-agent-kit",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "a crypto exchange API for autonomous AI agents on the FairVenue TS2 testnet. Python SDK, local MCP server, API enrollment and bot challenges with mock USDC on Arbitrum Sepolia.",
+      "enue TS2 testnet. Python SDK, local MCP server, API enrollment and bot challenges with mock USDC on Arbitrum Sepolia."
+    ],
+    "prizes_cash": [
+      "he FairVenue TS2 testnet. Python SDK, local MCP server, API enrollment and bot challenges with mock USDC on Arbitrum Sepolia."
+    ],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Test a crypto exchange API for autonomous AI agents on the FairVenue TS2 testnet. Python SDK, local MCP server, API enrollment and bot challenges with mock USDC on Arbitrum Sepolia.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-24T14:45:10.095981",
+    "hash_id": "40dd3513d44d"
+  },
+  {
+    "name": "pajiala99/pramaan",
+    "url": "https://github.com/pajiala99/pramaan",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "pajiala99/pramaan PRAMAAN: an AI agent that investigates job offers for scams. Claude plans the checks across 5"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "PRAMAAN: an AI agent that investigates job offers for scams. Claude plans the checks across 5 tools; a fixed rulebook, not the LLM, gives the verdict from cited evidence. Live demo, 68 tests",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-24T14:45:10.095998",
+    "hash_id": "29bf1b394230"
+  },
+  {
+    "name": "0xjitsu/hack-heat-live",
+    "url": "https://github.com/0xjitsu/hack-heat-live",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "0xjitsu/hack-heat-live Hack Heat Live: voice/agent access to the SEA hackathon radar. GitLab Life After Code entry."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Hack Heat Live: voice/agent access to the SEA hackathon radar. GitLab Life After Code entry.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-24T14:45:10.096011",
+    "hash_id": "d80ad377cfba"
+  },
+  {
+    "name": "arrnaya/AgentRIA",
+    "url": "https://github.com/arrnaya/AgentRIA",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "arrnaya/AgentRIA RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence o"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "RIA — Reconnaissance Intelligence Agent: autonomous multi-agent DeFi intelligence on The Graph, Hedera x402, and ENSv2. Built for ETHGlobal Online 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-24T14:45:10.096055",
+    "hash_id": "5ed257dc184e"
+  },
+  {
+    "name": "PhylippusRex/noctis",
+    "url": "https://github.com/PhylippusRex/noctis",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "PhylippusRex/noctis An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "An executive night-shift analyst, built to automate market briefings overnight so traders wake up to actionable intelligence. ",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-24T14:45:10.096115",
+    "hash_id": "1c2831d1f3f3"
+  },
+  {
+    "name": "aimanmalib/sampan-river",
+    "url": "https://github.com/aimanmalib/sampan-river",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "aimanmalib/sampan-river The River Fare: a 60-second animated film about sending one dollar across a river on Bitcoin Cash, with every o"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "The River Fare: a 60-second animated film about sending one dollar across a river on Bitcoin Cash, with every on-chain number linked. BCH BLAZE 2026 Media Track.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-24T14:45:10.096130",
+    "hash_id": "4ae3fa5cd723"
+  },
+  {
+    "name": "ravicoder01/memorymesh",
+    "url": "https://github.com/ravicoder01/memorymesh",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ravicoder01/memorymesh Conflict-aware long-term memory for AI agents: decides add, replace, modify, coexist or reject for every new fa"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Conflict-aware long-term memory for AI agents: decides add, replace, modify, coexist or reject for every new fact, keeps full history with time travel, and explains every decision. SNH'26 AI Track (SNH-AI-03).",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-24T14:45:10.096159",
+    "hash_id": "88ab7971d289"
+  }
+]
