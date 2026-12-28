@@ -1,0 +1,410 @@
+[
+  {
+    "name": "TejasS1233/iicpc-ai-interviewer",
+    "url": "https://github.com/TejasS1233/iicpc-ai-interviewer",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "TejasS1233/iicpc-ai-interviewer Evidence-first AI interviewer: verifies resume claims against code and build logs,"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Evidence-first AI interviewer: verifies resume claims against code and build logs, scores answers with deterministic rubrics, and cites every finding.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-28T17:38:05.936401",
+    "hash_id": "1e8dab3c5515"
+  },
+  {
+    "name": "Arshgill01/folio",
+    "url": "https://github.com/Arshgill01/folio",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Arshgill01/folio Folio — Turn forgotten local PDFs into one finishable chapter and 60-second closed-"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Folio — Turn forgotten local PDFs into one finishable chapter and 60-second closed-book recall (Sarvam Year-End Hackathon 2026)",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-28T17:38:05.936469",
+    "hash_id": "c8a5ac2ac8c7"
+  },
+  {
+    "name": "pyushjain/subsplit",
+    "url": "https://github.com/pyushjain/subsplit",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "pyushjain/subsplit Agentic bill-splitting demo that compares card offers, approves shared payments, and tracks repayments. Built with Next.js, FastAPI, MCP,"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Agentic bill-splitting demo that compares card offers, approves shared payments, and tracks repayments. Built with Next.js, FastAPI, MCP, and Sarvam AI.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-28T17:38:05.936492",
+    "hash_id": "132bef3e65a9"
+  },
+  {
+    "name": "leeminwoo1102/hakwon-gil",
+    "url": "https://github.com/leeminwoo1102/hakwon-gil",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "enRank.com API를 GitHub Actions로 주마다 다시 읽어 GitHub Pages에 올리는 정적 사이트 · 가져다 쓰는 GenRank API 주간 갱신 스타터(starter/) 포함 (GenRank 공모전 2027 개발 트랙 · GROV 보행 위험 격자)"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "학원 가는 길 — AI가 추천한 학원까지, 아이가 몇 걸음 돌아가면 덜 위험한지 찾아 줍니다. GenRank.com API를 GitHub Actions로 주마다 다시 읽어 GitHub Pages에 올리는 정적 사이트 · 가져다 쓰는 GenRank API 주간 갱신 스타터(starter/) 포함 (GenRank 공모전 2027 개발 트랙 · GROV 보행 위험 격자)",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-28T17:38:05.936516",
+    "hash_id": "996df544d3fc"
+  },
+  {
+    "name": "hariom-s27/divergence",
+    "url": "https://github.com/hariom-s27/divergence",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "hariom-s27/divergence Resolving Indian income-tax/GST treatment of stablecoin receipts — a pipeline t"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Resolving Indian income-tax/GST treatment of stablecoin receipts — a pipeline that finds where the law has no answer and says so, instead of guessing",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-28T17:38:05.936539",
+    "hash_id": "d117fa676abb"
+  },
+  {
+    "name": "Ponnilavanwork/kavach-voice-sarvam",
+    "url": "https://github.com/Ponnilavanwork/kavach-voice-sarvam",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Ponnilavanwork/kavach-voice-sarvam Hybrid multilingual voice cyber-safety shield powered by Saaras, Sarvam Prism, Sarvam 105B, Ma"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Hybrid multilingual voice cyber-safety shield powered by Saaras, Sarvam Prism, Sarvam 105B, Mayura & Bulbul across 11 Indian languages.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-28T17:38:05.936560",
+    "hash_id": "45985b349c9b"
+  },
+  {
+    "name": "ishan5608/Billbo",
+    "url": "https://github.com/ishan5608/Billbo",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ishan5608/Billbo WhatsApp AI agents that prepare GST paperwork for micro businesses — Tech4Bharat (GAVS Hackathon 2026)"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "WhatsApp AI agents that prepare GST paperwork for micro businesses — Tech4Bharat (GAVS Hackathon 2026)",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-28T17:38:05.936606",
+    "hash_id": "827c448de68b"
+  },
+  {
+    "name": "psahithireddy/sarvam-voice-cab",
+    "url": "https://github.com/psahithireddy/sarvam-voice-cab",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "psahithireddy/sarvam-voice-cab Book a cab by voice in your own Indian language. Built for elderly parents: it under"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Book a cab by voice in your own Indian language. Built for elderly parents: it understands \"the doctor I saw the other day\", confirms pickup and fare aloud, and books only after a clear yes. Uses Sarvam speech, language and translation models. Prototype with mock rides.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-28T17:38:05.936638",
+    "hash_id": "a8ca22ae2c4d"
+  },
+  {
+    "name": "2KRISHNAYADAV/BolaLikha",
+    "url": "https://github.com/2KRISHNAYADAV/BolaLikha",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "it. Is it written? Check spoken financial promises against policy PDFs in 23 languages with 6 live Sarvam AI APIs."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "They said it. Is it written? Check spoken financial promises against policy PDFs in 23 languages with 6 live Sarvam AI APIs.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-28T17:38:05.936659",
+    "hash_id": "df0eba94ce54"
+  },
+  {
+    "name": "Vedant817/jugaad",
+    "url": "https://github.com/Vedant817/jugaad",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Vedant817/jugaad Spoken-language compiler & Z3 verifier for everyday Indian-language rules (Sarvam Year-End Hackathon Track 05)"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Spoken-language compiler & Z3 verifier for everyday Indian-language rules (Sarvam Year-End Hackathon Track 05)",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-28T17:38:05.936675",
+    "hash_id": "30be9785ad22"
+  },
+  {
+    "name": "innovation64/tomorrow-mirror",
+    "url": "https://github.com/innovation64/tomorrow-mirror",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "and get scored against what did. A small world model with open weights, role agents and 14,202 real questions."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Go back to a real day, forecast what happens next, and get scored against what did. A small world model with open weights, role agents and 14,202 real questions.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-28T17:38:05.936695",
+    "hash_id": "cab952fd6ddf"
+  },
+  {
+    "name": "silizabusiness/holdfast",
+    "url": "https://github.com/silizabusiness/holdfast",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "l scouting, Sentinel sightlines, Operator timing, 5v5 setups, Cloud9 self-scout & 555-fold walk-forward validation on GRID data (Cloud9 x JetBrains)."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Holdfast — VALORANT tactical scouting, Sentinel sightlines, Operator timing, 5v5 setups, Cloud9 self-scout & 555-fold walk-forward validation on GRID data (Cloud9 x JetBrains).",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-28T17:38:05.936720",
+    "hash_id": "212a5a3c67a9"
+  },
+  {
+    "name": "IIITManjeet/apna-circuit",
+    "url": "https://github.com/IIITManjeet/apna-circuit",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "oss limit in the morning. When you hit it, your own voice calls you and the day closes. Built with Sarvam AI for Indian options traders."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Say your loss limit in the morning. When you hit it, your own voice calls you and the day closes. Built with Sarvam AI for Indian options traders.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-28T17:38:05.936737",
+    "hash_id": "259d928cb953"
+  },
+  {
+    "name": "GPOLNFT/fearlessedge",
+    "url": "https://github.com/GPOLNFT/fearlessedge",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "GPOLNFT/fearlessedge Pro LoL Fearless Draft war room & deterministic macro scouting engine powered by GRID tel"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Pro LoL Fearless Draft war room & deterministic macro scouting engine powered by GRID telemetry (Cloud9 x JetBrains Hackathon)",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-28T17:38:05.936769",
+    "hash_id": "943967a2516e"
+  },
+  {
+    "name": "JoahanMorales/upiixia-agentic-kit",
+    "url": "https://github.com/JoahanMorales/upiixia-agentic-kit",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "JoahanMorales/upiixia-agentic-kit The orchestration harness for multi-agent teams"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "The orchestration harness for multi-agent teams",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-28T17:38:05.936784",
+    "hash_id": "226ffa9a6df6"
+  },
+  {
+    "name": "yehorm14/Avenir",
+    "url": "https://github.com/yehorm14/Avenir",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "yehorm14/Avenir Career decision tool for UK school leavers using real ONS pay, employment and automation data. GUTS 2"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Career decision tool for UK school leavers using real ONS pay, employment and automation data. GUTS 2026. FastAPI, React, TypeScript.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-28T17:38:05.936801",
+    "hash_id": "9d6e5f45b8e4"
+  },
+  {
+    "name": "AbdulAlharbi/exec-advisor",
+    "url": "https://github.com/AbdulAlharbi/exec-advisor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AbdulAlharbi/exec-advisor Multi-agent AI executive advisor: grounded findings, adversarial review, computed"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent AI executive advisor: grounded findings, adversarial review, computed change detection.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-28T17:38:05.936831",
+    "hash_id": "740ebdeeee33"
+  }
+]
