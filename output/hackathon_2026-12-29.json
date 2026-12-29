@@ -1,0 +1,318 @@
+[
+  {
+    "name": "Prkhr01dev/anueron",
+    "url": "https://github.com/Prkhr01dev/anueron",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Prkhr01dev/anueron A voice agent that does a small business's phone work. AI takes the call, you approve, WhatsApp confirms. Built with Sarvam AI.",
+      "does a small business's phone work. AI takes the call, you approve, WhatsApp confirms. Built with Sarvam AI."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A voice agent that does a small business's phone work. AI takes the call, you approve, WhatsApp confirms. Built with Sarvam AI.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-29T15:42:20.520203",
+    "hash_id": "093d1079bd8a"
+  },
+  {
+    "name": "amruthssss/sarvam-hackathon-2026",
+    "url": "https://github.com/amruthssss/sarvam-hackathon-2026",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "amruthssss/sarvam-hackathon-2026 NativeGuide: an Android voice guide that helps first-time smartphone users do everyday tasks one step at a time, in 11 Indian languages. Built on Sarvam AI. I",
+      "amruthssss/sarvam-hackathon-2026 NativeGuide: an Android voice guide that helps first-time smartphone users do everyday tasks one step at a time, in 11 Indian languages. Built on Sarvam AI. It onl",
+      "amruthssss/sarvam-hackathon-2026 NativeGuide: an Android voice guide that helps first-time smartphone users do e"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "NativeGuide: an Android voice guide that helps first-time smartphone users do everyday tasks one step at a time, in 11 Indian languages. Built on Sarvam AI. It only guides; you do every tap. Sarvam Year-End Hackathon 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-29T15:42:20.520268",
+    "hash_id": "96699322331b"
+  },
+  {
+    "name": "Azimlearning/penyu-maritime",
+    "url": "https://github.com/Azimlearning/penyu-maritime",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Azimlearning/penyu-maritime Offline maritime awareness co-pilot: detects vessels, weighs the evidence for"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Offline maritime awareness co-pilot: detects vessels, weighs the evidence for local or foreign, and says so when it cannot tell. SEDIC 2026. Live demo: https://penyu-app.vercel.app",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-29T15:42:20.520329",
+    "hash_id": "f131396581a5"
+  },
+  {
+    "name": "Vedant817/jugaad",
+    "url": "https://github.com/Vedant817/jugaad",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Vedant817/jugaad Spoken-language compiler & Z3 verifier for everyday Indian-language rules (Sarvam Year-End Hackathon Track 05)"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Spoken-language compiler & Z3 verifier for everyday Indian-language rules (Sarvam Year-End Hackathon Track 05)",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-29T15:42:20.520358",
+    "hash_id": "ae75679b354b"
+  },
+  {
+    "name": "AbdulAlharbi/exec-advisor",
+    "url": "https://github.com/AbdulAlharbi/exec-advisor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AbdulAlharbi/exec-advisor Multi-agent AI executive advisor: grounded findings, adversarial review, computed"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent AI executive advisor: grounded findings, adversarial review, computed change detection.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-29T15:42:20.520372",
+    "hash_id": "1b2aa5461d6d"
+  },
+  {
+    "name": "TejasS1233/iicpc-ai-interviewer",
+    "url": "https://github.com/TejasS1233/iicpc-ai-interviewer",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "TejasS1233/iicpc-ai-interviewer Evidence-first AI interviewer: verifies resume claims against code and build logs,"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Evidence-first AI interviewer: verifies resume claims against code and build logs, scores answers with deterministic rubrics, and cites every finding.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-29T15:42:20.520390",
+    "hash_id": "c905dbe7dabc"
+  },
+  {
+    "name": "MarcoG57/RAG_Phinha",
+    "url": "https://github.com/MarcoG57/RAG_Phinha",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "MarcoG57/RAG_Phinha Works out which football team has the ball from tracking data. Made by three frie"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Works out which football team has the ball from tracking data. Made by three friends for More Than a Hack 2027",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-29T15:42:20.520411",
+    "hash_id": "cd319395ae80"
+  },
+  {
+    "name": "HiteshGhanchi/saboot",
+    "url": "https://github.com/HiteshGhanchi/saboot",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "at only says what it can prove. It fixes product problems, checks returns, refunds, deliveries and warranties, and backs every fact with a record. Traced and evaluated with Future AGI."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Hinglish customer support voice agent that only says what it can prove. It fixes product problems, checks returns, refunds, deliveries and warranties, and backs every fact with a record. Traced and evaluated with Future AGI.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-29T15:42:20.520445",
+    "hash_id": "45715ef0aa87"
+  },
+  {
+    "name": "ADITYAKUMARRAI2007/vaaniops",
+    "url": "https://github.com/ADITYAKUMARRAI2007/vaaniops",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ADITYAKUMARRAI2007/vaaniops VaaniOps — Closed-loop 11-language Indic voice QA & adversarial TTS benchmark stu",
+      "-language Indic voice QA & adversarial TTS benchmark studio on 6 Sarvam AI products (68 clips, 18 request_id-backed findings, zero-BYOK)"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "VaaniOps — Closed-loop 11-language Indic voice QA & adversarial TTS benchmark studio on 6 Sarvam AI products (68 clips, 18 request_id-backed findings, zero-BYOK)",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-29T15:42:20.520485",
+    "hash_id": "6994e87b2af6"
+  },
+  {
+    "name": "yehorm14/fire-sight",
+    "url": "https://github.com/yehorm14/fire-sight",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "yehorm14/fire-sight 3D fire-risk map of Glasgow: ward risk scores and dwelling-fire forecasts. FastAPI, React, MapLibre, pandas."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "3D fire-risk map of Glasgow: ward risk scores and dwelling-fire forecasts. FastAPI, React, MapLibre, pandas.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-29T15:42:20.520498",
+    "hash_id": "1a4c25c1b8b5"
+  },
+  {
+    "name": "Ayush24katiyar/fog-mode",
+    "url": "https://github.com/Ayush24katiyar/fog-mode",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Ayush24katiyar/fog-mode Fog Mode - know before your connection is at risk. Two-leg Indian Railways winter connec"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Fog Mode - know before your connection is at risk. Two-leg Indian Railways winter connection companion: staleness-aware risk engine, platform-change model, next-service ranking. FastAPI + Next.js + AWS Lambda/DynamoDB/EventBridge Scheduler/SNS (SAM).",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-29T15:42:20.520518",
+    "hash_id": "45b7ea9cffba"
+  },
+  {
+    "name": "ShaikRafi04/Smriti",
+    "url": "https://github.com/ShaikRafi04/Smriti",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "mriti Voice-first medicine reminder in Hindi, Telugu, and Kannada with a PIN-protected family dashboard — built with Sarvam AI (bulbul:v3, saaras:v4, sarvam-105b)."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Voice-first medicine reminder in Hindi, Telugu, and Kannada with a PIN-protected family dashboard — built with Sarvam AI (bulbul:v3, saaras:v4, sarvam-105b).",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-29T15:42:20.520536",
+    "hash_id": "e8f35f539911"
+  },
+  {
+    "name": "hariom-s27/divergence",
+    "url": "https://github.com/hariom-s27/divergence",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "hariom-s27/divergence Resolving Indian income-tax/GST treatment of stablecoin receipts — a pipeline t"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Resolving Indian income-tax/GST treatment of stablecoin receipts — a pipeline that finds where the law has no answer and says so, instead of guessing",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-29T15:42:20.520552",
+    "hash_id": "189601a28310"
+  }
+]
