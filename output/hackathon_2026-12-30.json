@@ -1,0 +1,339 @@
+[
+  {
+    "name": "yehorm14/fire-sight",
+    "url": "https://github.com/yehorm14/fire-sight",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "yehorm14/fire-sight 3D fire-risk map of Glasgow: ward risk scores and dwelling-fire forecasts. FastAPI, React, MapLibre, pandas."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "3D fire-risk map of Glasgow: ward risk scores and dwelling-fire forecasts. FastAPI, React, MapLibre, pandas.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-30T14:57:55.752297",
+    "hash_id": "a262d42da45a"
+  },
+  {
+    "name": "stellarlumens29/branchbox",
+    "url": "https://github.com/stellarlumens29/branchbox",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "stellarlumens29/branchbox Forkable AI sandboxes on virtax points: Python SDK, egress containment, transac"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Forkable AI sandboxes on virtax points: Python SDK, egress containment, transactional attestation, Postgres branches, eBPF egress compiler",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-30T14:57:55.752352",
+    "hash_id": "e145e62e11ef"
+  },
+  {
+    "name": "alexcsl/goodhart",
+    "url": "https://github.com/alexcsl/goodhart",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "alexcsl/goodhart A Bittensor subnet that pays miners to find loopholes in automatic graders"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A Bittensor subnet that pays miners to find loopholes in automatic graders",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-30T14:57:55.752402",
+    "hash_id": "b0138087dcd5"
+  },
+  {
+    "name": "NickRudenko/hackerrank-marketing-budget-agent",
+    "url": "https://github.com/NickRudenko/hackerrank-marketing-budget-agent",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "NickRudenko/hackerrank-marketing-budget-agent AI agent that allocates marketing budgets. Built for HackerRank Orchestrate, D"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "AI agent that allocates marketing budgets. Built for HackerRank Orchestrate, December 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-30T14:57:55.752419",
+    "hash_id": "cb2c1e21a3dd"
+  },
+  {
+    "name": "Kaos599/Kaos599",
+    "url": "https://github.com/Kaos599/Kaos599",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Engineer at Spectatr AI building multi-agent systems, production RAG pipelines, and LLM evaluation frameworks with LangGraph, MCP, and LangSmith. Google GenAI Exchange '24 winner.",
+      "Kaos599/Kaos599 Profile README for Harsh Dayal (Kaos599) AI Engineer at Spectatr AI building multi-agent systems, production RAG pipelin"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Profile README for Harsh Dayal (Kaos599) AI Engineer at Spectatr AI building multi-agent systems, production RAG pipelines, and LLM evaluation frameworks with LangGraph, MCP, and LangSmith. Google GenAI Exchange '24 winner.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-30T14:57:55.752453",
+    "hash_id": "201067e5fa3c"
+  },
+  {
+    "name": "Code-Brew-Git-Hub/alphaforge-autopilot",
+    "url": "https://github.com/Code-Brew-Git-Hub/alphaforge-autopilot",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "rew-Git-Hub/alphaforge-autopilot An autonomous trading agent prototype for the MOEX AI Hackathon on ArenaGo. Includes portfolio risk checks, simulated execution and decision logs."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "An autonomous trading agent prototype for the MOEX AI Hackathon on ArenaGo. Includes portfolio risk checks, simulated execution and decision logs.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-30T14:57:55.752471",
+    "hash_id": "c80849b6e24d"
+  },
+  {
+    "name": "gawbi/dreamrobot",
+    "url": "https://github.com/gawbi/dreamrobot",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "gawbi/dreamrobot WABBIT: 주문한 물건을 집고, 맞는지 확인한 뒤 상자에 담는 로봇팔. Dream-1 모델을 받은 그대로 쓰고 동작은 움직이기 전에 매번 검사. Ralphthon P"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "WABBIT: 주문한 물건을 집고, 맞는지 확인한 뒤 상자에 담는 로봇팔. Dream-1 모델을 받은 그대로 쓰고 동작은 움직이기 전에 매번 검사. Ralphthon Physical Track 1 3위",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-30T14:57:55.752493",
+    "hash_id": "f08f8f32e7f8"
+  },
+  {
+    "name": "gawbi/qwen-robot",
+    "url": "https://github.com/gawbi/qwen-robot",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "gawbi/qwen-robot 규칙 문서 한 줄을 고치면 다시 학습하지 않아도 행동이 바뀌는 가정 돌봄 로봇팔. Build with Qwen: AutoRAG Hackathon 아이디어 트랙 우수상"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "규칙 문서 한 줄을 고치면 다시 학습하지 않아도 행동이 바뀌는 가정 돌봄 로봇팔. Build with Qwen: AutoRAG Hackathon 아이디어 트랙 우수상",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-30T14:57:55.752521",
+    "hash_id": "5e372bca7e03"
+  },
+  {
+    "name": "Code-Brew-Git-Hub/enigma-motiv-assistant",
+    "url": "https://github.com/Code-Brew-Git-Hub/enigma-motiv-assistant",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ma-motiv-assistant A telecom support assistant built for EnigmaHack. Uses billing data to explain charges and diagnose connectivity issues in a React WebView."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A telecom support assistant built for EnigmaHack. Uses billing data to explain charges and diagnose connectivity issues in a React WebView.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-30T14:57:55.752549",
+    "hash_id": "bb97a42c1b49"
+  },
+  {
+    "name": "AmitChowdary122/cyber-openenv",
+    "url": "https://github.com/AmitChowdary122/cyber-openenv",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AmitChowdary122/cyber-openenv CyberSOC Arena: a simulator where an AI model plays a security analyst. Finalis"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "CyberSOC Arena: a simulator where an AI model plays a security analyst. Finalist project, Meta PyTorch OpenEnv Hackathon 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-30T14:57:55.752564",
+    "hash_id": "1cc530cf3357"
+  },
+  {
+    "name": "Code-Brew-Git-Hub/filament-challenge-2026",
+    "url": "https://github.com/Code-Brew-Git-Hub/filament-challenge-2026",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "-Brew-Git-Hub/filament-challenge-2026 Code&Brew’s Track A solution for Filament Challenge 2026. Comparing Otsu thresholding with and without background subtraction for filament segmentation."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Code&Brew’s Track A solution for Filament Challenge 2026. Comparing Otsu thresholding with and without background subtraction for filament segmentation.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-30T14:57:55.752583",
+    "hash_id": "eae05d6d01e1"
+  },
+  {
+    "name": "AbdulAlharbi/exec-advisor",
+    "url": "https://github.com/AbdulAlharbi/exec-advisor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AbdulAlharbi/exec-advisor Multi-agent AI executive advisor: grounded findings, adversarial review, computed"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent AI executive advisor: grounded findings, adversarial review, computed change detection.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-30T14:57:55.752596",
+    "hash_id": "58146ef511f1"
+  },
+  {
+    "name": "adilkhattak42201-del/lifelink-pakistan",
+    "url": "https://github.com/adilkhattak42201-del/lifelink-pakistan",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "akistan LifeLink Pakistan - local-first blood donation coordination app (Streamlit + SQLite) with requests, donor/hospital management, tracking, Urdu/Roman Urdu support, admin roles and test-safe cont"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "LifeLink Pakistan - local-first blood donation coordination app (Streamlit + SQLite) with requests, donor/hospital management, tracking, Urdu/Roman Urdu support, admin roles and test-safe contact workflow.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-30T14:57:55.752614",
+    "hash_id": "f847dd44183d"
+  },
+  {
+    "name": "System625/Prysm-Lens",
+    "url": "https://github.com/System625/Prysm-Lens",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ens Name the game in any gameplay clip from the pixels alone: SAM 3.1 + Perception Encoder + Muse Spark. Meta AI Developer Hackathon 2026."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Name the game in any gameplay clip from the pixels alone: SAM 3.1 + Perception Encoder + Muse Spark. Meta AI Developer Hackathon 2026.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2026-12-30T14:57:55.752635",
+    "hash_id": "a283e695aecf"
+  }
+]
