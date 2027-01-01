@@ -1,0 +1,315 @@
+[
+  {
+    "name": "stellarlumens29/branchbox",
+    "url": "https://github.com/stellarlumens29/branchbox",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "stellarlumens29/branchbox Forkable AI sandboxes on virtax points: Python SDK, egress containment, transac"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Forkable AI sandboxes on virtax points: Python SDK, egress containment, transactional attestation, Postgres branches, eBPF egress compiler",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2027-01-01T15:42:37.610268",
+    "hash_id": "3cbe69630470"
+  },
+  {
+    "name": "ayushagarwalhere/last-good-machine",
+    "url": "https://github.com/ayushagarwalhere/last-good-machine",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "ayushagarwalhere/last-good-machine A guard for the AI agent you leave running overnight on a Fly Sprite: ch"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A guard for the AI agent you leave running overnight on a Fly Sprite: checkpoint every action, bisect in deny-all labs, repair only what broke. Fly.io Hack-mas.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2027-01-01T15:42:37.610329",
+    "hash_id": "912cbe54c6e3"
+  },
+  {
+    "name": "tanishagupta-g/retail-inventory-agents",
+    "url": "https://github.com/tanishagupta-g/retail-inventory-agents",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "gents Multi-agent AI simulation for retail inventory: demand forecasting, automated restocking and warehouse-supplier coordination (Hack the Future)"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent AI simulation for retail inventory: demand forecasting, automated restocking and warehouse-supplier coordination (Hack the Future)",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2027-01-01T15:42:37.610346",
+    "hash_id": "ab7e34608120"
+  },
+  {
+    "name": "giladfeldman/hackathon-many-analysts",
+    "url": "https://github.com/giladfeldman/hackathon-many-analysts",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "giladfeldman/hackathon-many-analysts A free hackathon: careful people who ask one question of one table can get different answers. Repair a research plan, l",
+      "giladfeldman/hackathon-many-analysts A free hackathon: careful people who ask one question of one table can get different answers. Repair a research plan, lock it, open the data, and"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A free hackathon: careful people who ask one question of one table can get different answers. Repair a research plan, lock it, open the data, and compare.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2027-01-01T15:42:37.610362",
+    "hash_id": "b5c804f0b00d"
+  },
+  {
+    "name": "giladfeldman/ai-for-better-metascience",
+    "url": "https://github.com/giladfeldman/ai-for-better-metascience",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "e A free course of hackathons about how science goes wrong, and how to find out, with a free AI as partner. Learn alone or teach it."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A free course of hackathons about how science goes wrong, and how to find out, with a free AI as partner. Learn alone or teach it.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2027-01-01T15:42:37.610400",
+    "hash_id": "61c44295bfbf"
+  },
+  {
+    "name": "rmonsur/straddle",
+    "url": "https://github.com/rmonsur/straddle",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "rmonsur/straddle Moves a virtax machine that is too busy to move, and runs one Linux guest on two servers. Post-copy live migration for virtax, with every recording to judge again."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Moves a virtax machine that is too busy to move, and runs one Linux guest on two servers. Post-copy live migration for virtax, with every recording to judge again.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2027-01-01T15:42:37.610417",
+    "hash_id": "b72264ee4bc8"
+  },
+  {
+    "name": "Manu577228/Proofline",
+    "url": "https://github.com/Manu577228/Proofline",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "Manu577228/Proofline Proofline is an evidence-first AI research platform powered by Produck. It discovers web sources, extracts original passages, generates ci"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Proofline is an evidence-first AI research platform powered by Produck. It discovers web sources, extracts original passages, generates citation-backed answers and lets users verify quotations against saved evidence. Reusable Produck workflows support backend regression testing.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2027-01-01T15:42:37.610436",
+    "hash_id": "50e40718e5d8"
+  },
+  {
+    "name": "yehorm14/fire-sight",
+    "url": "https://github.com/yehorm14/fire-sight",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "yehorm14/fire-sight 3D fire-risk map of Glasgow: ward risk scores and dwelling-fire forecasts. FastAPI, React, MapLibre, pandas."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "3D fire-risk map of Glasgow: ward risk scores and dwelling-fire forecasts. FastAPI, React, MapLibre, pandas.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2027-01-01T15:42:37.610450",
+    "hash_id": "54b9dfa8fa7f"
+  },
+  {
+    "name": "AbdulAlharbi/exec-advisor",
+    "url": "https://github.com/AbdulAlharbi/exec-advisor",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "AbdulAlharbi/exec-advisor Multi-agent AI executive advisor: grounded findings, adversarial review, computed"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "Multi-agent AI executive advisor: grounded findings, adversarial review, computed change detection.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2027-01-01T15:42:37.610490",
+    "hash_id": "f52d26eca03d"
+  },
+  {
+    "name": "giladfeldman/hackathon-error-checking",
+    "url": "https://github.com/giladfeldman/hackathon-error-checking",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "numbers in papers that do not fit, check what an AI says about a paper, and ask the authors a fair question."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A free hackathon: find numbers in papers that do not fit, check what an AI says about a paper, and ask the authors a fair question.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2027-01-01T15:42:37.610504",
+    "hash_id": "f8c10468398c"
+  },
+  {
+    "name": "giladfeldman/hackathon-publication-bias",
+    "url": "https://github.com/giladfeldman/hackathon-publication-bias",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "an/hackathon-publication-bias A free hackathon: see what missing studies do to an average, and how far the corrections for it can be trusted."
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A free hackathon: see what missing studies do to an average, and how far the corrections for it can be trusted.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2027-01-01T15:42:37.610516",
+    "hash_id": "fcf5ed8b5d95"
+  },
+  {
+    "name": "giladfeldman/hackathon-research-website",
+    "url": "https://github.com/giladfeldman/hackathon-research-website",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "giladfeldman/hackathon-research-website A free hackathon: check a page that tells people who they are, repair it, and see how a"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "A free hackathon: check a page that tells people who they are, repair it, and see how an average can give a person away.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2027-01-01T15:42:37.610571",
+    "hash_id": "f55899bf8f39"
+  },
+  {
+    "name": "nguyenmaudung/braille-ai-jam-2026",
+    "url": "https://github.com/nguyenmaudung/braille-ai-jam-2026",
+    "source": "github",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "location": "Online / Italia",
+    "format": "Hackathon",
+    "prizes_hardware": [
+      "nguyenmaudung/braille-ai-jam-2026 BrailleGuard: Braille QC for medicine packaging (MVP with simulated inference). AI-JAM US 2026: 9th of 840 en"
+    ],
+    "prizes_cash": [],
+    "prizes_other": [],
+    "team_size": "1-5",
+    "eligibility": "Open",
+    "description": "BrailleGuard: Braille QC for medicine packaging (MVP with simulated inference). AI-JAM US 2026: 9th of 840 entries, Silver Award (Healthcare). Team project, AI-assisted.",
+    "tags": [
+      "github",
+      "open-source"
+    ],
+    "scraped_at": "2027-01-01T15:42:37.610585",
+    "hash_id": "10fc95488fab"
+  }
+]
